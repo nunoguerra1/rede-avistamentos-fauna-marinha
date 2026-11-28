@@ -66,4 +66,5 @@ As dúvidas DUV01 a DUV04 (etapa 1) continuam abertas. Novas:
 
 - **DA01:** necessidades de nível HIP e INF permanecem registradas, mas não serão tratadas como confirmadas na priorização.
 - **DA02:** as necessidades NEC-A01 a NEC-A11 descrevem o que o envolvido precisa, sem fixar solução. As soluções entram apenas como requisitos na etapa 4.
-- **DA03:** quando T2 ou T3 forem realizadas, os níveis de evidência serão atualizados em um PR próprio, sem apagar o registro anterior.
+- **DA03:** como T2 e T3 não serão aplicadas (D02), nenhuma necessidade chegará ao nível CONF nesta versão. Isso é
+  registrado como limitação e deve ser confirmado em situação real.

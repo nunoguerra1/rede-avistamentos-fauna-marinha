@@ -32,12 +32,13 @@ Acesso em 26/11/2026.
 | ID | Técnica | Envolvidos | Informação que se quer obter | Status em 26/11/2026 | Limitações |
 |---|---|---|---|---|---|
 | T1 | Análise de documentos | ENV01 a ENV07 | Como avistamentos são registrados hoje, por quem e com que dados | **Realizada** (seção 5) | Fontes secundárias; cobre poucas regiões |
-| T2 | Questionário curto online para observadores | ENV01, ENV03 | Hábitos de registro, dificuldades, preocupações com privacidade | **Planejada, não realizada** | Amostra por conveniência, tende a vir de quem tem contato com o litoral |
-| T3 | Entrevista curta (15 min) com validador ou pesquisador | ENV04, ENV05 | Informações mínimas para validar, erros comuns, formatos de dados | **Planejada, convite não enviado** | Depende de resposta de terceiros |
-| T4 | Cenário contextualizado declarado | Todos | Substituto, caso T2 e T3 não aconteçam | **Reserva** | Não gera evidência real; precisa ser declarado como cenário |
+| T2 | Questionário curto online para observadores | ENV01, ENV03 | Hábitos de registro, dificuldades, preocupações com privacidade | **Não será aplicada (D02)** | Amostra por conveniência, tende a vir de quem tem contato com o litoral |
+| T3 | Entrevista curta (15 min) com validador ou pesquisador | ENV04, ENV05 | Informações mínimas para validar, erros comuns, formatos de dados | **Não será aplicada (D02)** | Depende de resposta de terceiros |
+| T4 | Cenário contextualizado declarado | Todos | Substituto, caso T2 e T3 não aconteçam | **Adotada (cenário declarado)** | Não gera evidência real; precisa ser declarado como cenário |
 
-**Decisão D02 (confirmar em dupla):** meta mínima de respostas do questionário (T2) e prazo para enviar o convite de T3.
-Modelos de convite estão em `docs/02-envolvidos-e-elicitacao/convite-modulo-a.md`.
+**Decisão D02 (28/11/2026):** T2 e T3 não serão aplicadas por falta de acesso a usuários reais no prazo. A elicitação do
+módulo A se baseia em T1 (análise documental) e T4 (cenário declarado), como a professora permite quando não há acesso
+a usuários reais. Os modelos de convite e roteiros ficam como apêndice.
 
 ## 4. Roteiros
 

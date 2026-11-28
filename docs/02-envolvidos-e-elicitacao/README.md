@@ -12,9 +12,10 @@ equipes de resposta), e os integrantes não moram no litoral. Por isso:
 
 1. A elicitação **realizada** até agora é **documental**: análise de artigos, relatórios e notícias, com
    as fontes citadas. Não houve entrevistas nem observação de campo.
-2. Questionário e entrevista estão **planejados**, com status registrado. Só serão descritos como
-   realizados quando acontecerem, com data e fonte.
-3. Se não houver respostas, a equipe trabalhará com **cenário declarado**, separando fatos de hipóteses.
+2. Questionário e entrevista **não serão aplicados** nesta versão (decisão D02, 28/11/2026): a equipe não tem
+   acesso a usuários reais dentro do prazo. Os instrumentos permanecem como apêndice, caso seja possível aplicá-los depois.
+3. A equipe trabalha com **análise documental e cenário declarado**, separando fatos de hipóteses e registrando o que
+   precisaria ser confirmado em situação real.
 4. Nada neste documento apresenta como real uma conversa ou resposta que não ocorreu.
 
 ## Convenções

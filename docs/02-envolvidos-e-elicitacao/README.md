@@ -3,7 +3,10 @@
 Este documento é o índice da etapa 2. Cada módulo tem seu arquivo, para evitar conflitos de edição:
 
 - [Módulo A — Avistamentos](modulo-a.md)
-- Módulo B — Encalhes (`modulo-b.md`, a ser criado no PR do parceiro)
+- [Módulo B — Encalhes](modulo-b.md)
+
+Em Encalhes, a análise documental e o cenário contextualizado estão registrados. Os instrumentos de apoio
+permanecem sem aplicação nesta versão.
 
 ## Declaração sobre a elicitação (leitura obrigatória)
 
@@ -21,5 +24,8 @@ equipes de resposta), e os integrantes não moram no litoral. Por isso:
 ## Convenções
 
 - **ENV** = envolvido · **HIP** = hipótese · **T** = técnica de elicitação · **RA** = referência do módulo A
+- **ENV-B01** em diante = envolvidos exclusivos de Encalhes · **RB1** em diante = referências de Encalhes · **ACH-B01** em diante = achados documentais de Encalhes
+- Envolvidos compartilhados conservam o ID existente, como `ENV05`.
 - **[FATO]** tem fonte citada · **[HIPÓTESE]** precisa de confirmação
-- Referências R1 a R9 estão em `docs/referencias.md`
+- **[INFERÊNCIA]** indica uma interpretação derivada das fontes.
+- As referências compartilhadas estão em [docs/referencias.md](../referencias.md).

@@ -72,3 +72,37 @@ Os requisitos não funcionais (RNF-A01 a A09) são transversais e não pertencem
 
 ### Resultado esperado
 Avistamento armazenado, identificável e disponível na fila do validador.
+
+
+## 4. Descrição textual: UC-A07 Validar registro
+
+| Campo | Conteúdo |
+|---|---|
+| Objetivo | Confirmar ou rejeitar um registro de avistamento, garantindo a qualidade dos dados |
+| Ator principal | Validador |
+| Pré-condições | Validador aprovado por um administrador (RN-A02) e ao menos um registro pendente |
+| Pós-condições (sucesso) | Registro com status atualizado; validador, data e hora registrados; observador informado do resultado |
+| Requisitos relacionados | RF-A10, RF-A11, RF-A13, RF-A09; RN-A01, RN-A02, RN-A03, RN-A08, RN-A11 |
+
+### Fluxo principal
+1. O validador solicita a fila de registros pendentes.
+2. O sistema lista os registros, com os que têm mídia antes dos demais (RF-A10, RN-A11).
+3. O validador seleciona um registro.
+4. O sistema exibe os dados, a mídia e os alertas de possível duplicidade (RF-A13).
+5. O validador confere a espécie e as demais informações.
+6. O validador marca o registro como "validado", informando a espécie confirmada.
+7. O sistema atualiza o status, registra validador, data e hora (RF-A11) e informa o observador (RF-A09).
+
+### Fluxos alternativos
+- **6a.** O validador rejeita o registro, informando o motivo (RN-A08).
+- **6b.** O validador considera o registro insuficiente: executa UC-A08 (extensão) e o registro fica "necessita mais informação".
+- **6c.** O registro é duplicado: o validador decide unir ou manter os registros.
+- **6d.** O registro é sensível: executa UC-A13.
+
+### Fluxos de exceção
+- **3e.** O registro é de autoria do próprio validador: o sistema impede a validação (RN-A03).
+- **1e.** Não há registros pendentes: o sistema informa que a fila está vazia.
+- **7e.** Falha ao salvar a decisão: o sistema não altera o status e informa o erro.
+
+### Resultado esperado
+Registro validado ou rejeitado, com histórico da decisão.

@@ -1,0 +1,11 @@
+# 09 · Uso de ferramentas de IA
+
+| Ferramenta | Finalidade | Onde foi usada | Como foi revisado criticamente |
+|---|---|---|---|
+| Claude (Anthropic) | Estrutura do repositório, templates e plano de PRs | PR 0 | Revisão cruzada via PR |
+| Claude (Anthropic) | Pesquisa web de fontes e redação do rascunho de contexto e escopo | PR 1 (`docs/01`, `docs/referencias.md`) | Conferência dos fatos nas fontes R1 a R9 e revisão via PR |
+| Claude (Anthropic) | Pesquisa de fontes, rascunho de envolvidos, roteiros e modelos de convite do Módulo A | PR 2 (`docs/02-.../modulo-a.md`) | Conferência dos achados nas fontes RA1 a RA4 e revisão via PR |
+
+Declaração: a equipe revisa, adapta e assume a responsabilidade por todos os artefatos entregues.
+Nenhuma entrevista, observação ou validação que não ocorreu é apresentada como real.
+Cada novo uso de IA deve ganhar uma linha nesta tabela no mesmo PR em que acontecer.

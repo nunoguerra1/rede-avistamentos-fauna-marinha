@@ -1,0 +1,69 @@
+@startuml
+title Diagrama de casos de uso - Rede de Registro de Avistamentos e Encalhes de Fauna Marinha
+top to bottom direction
+skinparam shadowing false
+skinparam dpi 200
+skinparam packageStyle rectangle
+skinparam nodesep 20
+skinparam ranksep 45
+skinparam usecase {
+  BackgroundColor #FFFFFF
+  BorderColor #1F4E79
+}
+skinparam actorBorderColor #1F4E79
+
+actor "Observador" as OBS
+actor "Validador" as VAL
+actor "Administrador" as ADM
+actor "Instituição de\nmonitoramento" as INS
+actor "Equipe de resposta\n(Módulo B)" as EQP
+
+rectangle "Rede de Registro de Avistamentos e Encalhes" {
+
+  package "Módulo A - Avistamentos" {
+    usecase "UC-A02\nCadastrar\nobservador" as UCA02
+    usecase "UC-A09\nAcompanhar resultado\nda validação" as UCA09
+    usecase "UC-A03\nAnexar foto\nou vídeo" as UCA03
+    usecase "UC-A01\nRegistrar\navistamento" as UCA01
+    usecase "UC-A04\nEncaminhar animal\nem terra ao fluxo\nde encalhes" as UCA04
+    usecase "UC-A08\nSolicitar e fornecer\ninformação adicional" as UCA08
+    usecase "UC-A07\nValidar\nregistro" as UCA07
+    usecase "UC-A13\nMarcar registro\ncomo sensível" as UCA13
+    usecase "UC-A05\nConsultar\nregistros" as UCA05
+    usecase "UC-A06\nExportar registros\nvalidados" as UCA06
+    usecase "UC-A10\nGerenciar validadores\ne instituições" as UCA10
+    usecase "UC-A11\nModerar\nregistros" as UCA11
+    usecase "UC-A12\nConsultar indicadores\nde observadores" as UCA12
+  }
+
+  package "Módulo B - Encalhes (provisório)" {
+    usecase "UC-B01\nReportar encalhe" as UCB01
+    usecase "UC-B02\nAcompanhar caso" as UCB02
+  }
+}
+
+OBS --> UCA02
+OBS --> UCA01
+OBS --> UCA09
+OBS --> UCA08
+OBS --> UCA05
+VAL --> UCA07
+VAL --> UCA08
+VAL --> UCA13
+VAL --> UCA05
+ADM --> UCA10
+ADM --> UCA11
+ADM --> UCA12
+ADM --> UCA13
+ADM --> UCA05
+INS --> UCA05
+INS --> UCA06
+EQP --> UCB01
+EQP --> UCB02
+
+UCA03 .> UCA01 : <<extend>>
+UCA04 .> UCA01 : <<extend>>
+UCA08 .> UCA07 : <<extend>>
+UCA06 .> UCA05 : <<include>>
+UCA04 .> UCB01 : <<include>>
+@enduml

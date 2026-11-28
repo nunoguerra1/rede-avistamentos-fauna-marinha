@@ -8,6 +8,7 @@
 | Claude (Anthropic) | Rascunho das necessidades, restrições, dúvidas e conflitos do Módulo A | PR 4 (`docs/03-necessidades/`) | Conferência da origem de cada NEC nos achados ACH e referências, e revisão via PR |
 | Claude (Anthropic) | Rascunho dos requisitos funcionais, não funcionais e regras do Módulo A | PR 6 (`docs/04-requisitos/modulo-a.md`) | Conferência da origem de cada requisito nas NEC e revisão cruzada pelo parceiro pendente |
 | Claude (Anthropic) | Rascunho da priorização MoSCoW e dos conflitos do Módulo A | PR 7 (`docs/05-priorizacao-e-conflitos/modulo-a.md`) | Conferência dos critérios contra os requisitos e revisão cruzada pelo parceiro pendente |
+| Claude (Anthropic) | Rascunho do diagrama de casos de uso (PlantUML), do catálogo e das descrições UC-A01 e UC-A07 | PR 8 (`diagramas/`, `docs/06-casos-de-uso/`) | Conferência do diagrama contra os requisitos e revisão cruzada pelo parceiro pendente |
 
 Declaração: a equipe revisa, adapta e assume a responsabilidade por todos os artefatos entregues.
 Nenhuma entrevista, observação ou validação que não ocorreu é apresentada como real.

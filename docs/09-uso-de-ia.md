@@ -5,6 +5,7 @@
 | Claude (Anthropic) | Estrutura do repositório, templates e plano de PRs | PR 0 | Revisão cruzada via PR |
 | Claude (Anthropic) | Pesquisa web de fontes e redação do rascunho de contexto e escopo | PR 1 (`docs/01`, `docs/referencias.md`) | Conferência dos fatos nas fontes R1 a R9 e revisão via PR |
 | Claude (Anthropic) | Pesquisa de fontes, rascunho de envolvidos, roteiros e modelos de convite do Módulo A | PR 2 (`docs/02-.../modulo-a.md`) | Conferência dos achados nas fontes RA1 a RA4 e revisão via PR |
+| Claude (Anthropic) | Rascunho das necessidades, restrições, dúvidas e conflitos do Módulo A | PR 4 (`docs/03-necessidades/`) | Conferência da origem de cada NEC nos achados ACH e referências, e revisão via PR |
 
 Declaração: a equipe revisa, adapta e assume a responsabilidade por todos os artefatos entregues.
 Nenhuma entrevista, observação ou validação que não ocorreu é apresentada como real.

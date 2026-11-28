@@ -9,6 +9,7 @@
 | Claude (Anthropic) | Rascunho dos requisitos funcionais, não funcionais e regras do Módulo A | PR 6 (`docs/04-requisitos/modulo-a.md`) | Conferência da origem de cada requisito nas NEC e revisão cruzada pelo parceiro pendente |
 | Claude (Anthropic) | Rascunho da priorização MoSCoW e dos conflitos do Módulo A | PR 7 (`docs/05-priorizacao-e-conflitos/modulo-a.md`) | Conferência dos critérios contra os requisitos e revisão cruzada pelo parceiro pendente |
 | Claude (Anthropic) | Rascunho do diagrama de casos de uso (PlantUML), do catálogo e das descrições UC-A01 e UC-A07 | PR 8 (`diagramas/`, `docs/06-casos-de-uso/`) | Conferência do diagrama contra os requisitos e revisão cruzada pelo parceiro pendente |
+| Codex (OpenAI) | Pesquisa documental, organização das evidências e elaboração do mapa de envolvidos, dos roteiros e do cenário hipotético de Encalhes | Item 3 de `PLANO-DE-PRS.md` (`docs/02-envolvidos-e-elicitacao/modulo-b.md`, índice da etapa e `docs/referencias.md`) | Conferência dos achados, links e identificadores pelo Codex. Revisão humana inicial com ajustes solicitados. Revisão cruzada pelo colega pendente. |
 
 Declaração: a equipe revisa, adapta e assume a responsabilidade por todos os artefatos entregues.
 Nenhuma entrevista, observação ou validação que não ocorreu é apresentada como real.

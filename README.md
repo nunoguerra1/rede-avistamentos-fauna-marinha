@@ -6,7 +6,7 @@ UTFPR – Campus Cornélio Procópio
 | Integrante | Módulo principal |
 |---|---|
 | Nuno Guera | Módulo A — Avistamentos |
-| (nome do parceiro) | Módulo B — Encalhes |
+| José Luiz | Módulo B — Encalhes |
 
 O foco é a Engenharia de Requisitos. Não há implementação de software: o produto é uma
 especificação documentada, modelos UML coerentes e um registro de verificação e validação.

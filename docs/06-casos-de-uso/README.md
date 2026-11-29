@@ -3,10 +3,11 @@
 Um arquivo por módulo:
 
 - [Módulo A — Avistamentos](modulo-a.md)
-- Módulo B — Encalhes (`modulo-b.md`, no PR do parceiro)
+- [Módulo B — Encalhes](modulo-b.md)
 
 O diagrama geral é único e fica em `diagramas/`. O código-fonte está em `diagramas/src/casos-de-uso.puml`
 e a imagem em `diagramas/export/casos-de-uso.png`.
+Os casos provisórios de Encalhes permanecem no diagrama até a consolidação conjunta (item 9 do plano).
 
 ## Conferências da professora (aplicadas ao diagrama)
 

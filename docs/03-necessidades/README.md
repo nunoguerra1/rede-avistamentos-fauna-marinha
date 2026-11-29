@@ -3,7 +3,7 @@
 Índice da etapa 3, com um arquivo por módulo (evita conflito de edição):
 
 - [Módulo A — Avistamentos](modulo-a.md)
-- Módulo B — Encalhes (`modulo-b.md`, no PR do parceiro)
+- [Módulo B — Encalhes](modulo-b.md)
 
 ## Método
 

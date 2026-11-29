@@ -64,3 +64,33 @@ Os RNF são transversais. RNF-B01 a RNF-B04 protegem a autenticação, o comprov
 
 ### Resultado esperado
 Suspeita registrada com origem e dados disponíveis para encaminhamento. O comprovante permite consultar apenas o retorno liberado para esse aviso.
+
+## 4. Descrição textual: UC-B05 Realizar triagem de ocorrência
+
+| Campo | Conteúdo |
+|---|---|
+| Objetivo | Avaliar a suspeita, justificar a classificação e manter a avaliação distinguível do relato inicial |
+| Ator principal | Equipe de resposta |
+| Pré-condições | Equipe autenticada e autorizada para o caso, com aceite registrado em UC-B03 (RN-B02, RN-B04) |
+| Pós-condições (sucesso) | Avaliação justificada registrada no caso em triagem. O relato inicial, a origem e o histórico permanecem disponíveis aos perfis autorizados |
+| Requisitos relacionados | RF-B03, RF-B06, RF-B09, RN-B02, RN-B03, RN-B04, RN-B06, RN-B07, RNF-B01, RNF-B02, RNF-B03, RNF-B05, RNF-B06 |
+
+### Fluxo principal
+1. A equipe localiza um caso que assumiu pela consulta básica, disponível sem RF-B12.
+2. O sistema confere as permissões e exibe os dados autorizados e a origem do relato. A posição precisa fica restrita aos perfis autorizados, inclusive antes da avaliação de sensibilidade.
+3. A equipe inicia a avaliação. O sistema muda a situação para “em triagem” (RN-B04).
+4. A equipe avalia os dados disponíveis e registra, com justificativa, encalhe, não encalhe ou avaliação inconclusiva (RF-B06).
+5. O sistema guarda a avaliação separadamente do relato inicial e registra autoria, data, hora e alterações na trilha (RNF-B05, RNF-B06).
+
+### Fluxos alternativos
+- **4a.** Dados insuficientes. A equipe registra avaliação inconclusiva e, se houver contato, pode pedir complemento. O pedido e o complemento recebido ficam associados ao relato. O caso pode permanecer em triagem.
+- **4b.** A avaliação indica não encalhe. A equipe registra o motivo e pode seguir o encerramento regular em UC-B07 quando não houver providências pendentes, independentemente de RF-B07 (RN-B08).
+- **4c.** A equipe identifica um avistamento na avaliação de não encalhe. Pode propor o retorno em UC-B10 se RF-B07 estiver na versão e INT-01 estiver alinhada. Encalhes mantém a responsabilidade até o aceite. Em caso de recusa, a equipe registra o motivo e pode seguir o encerramento regular (RN-B08).
+- **5a.** Outra equipe precisa assumir o caso. A coordenação registra o repasse em UC-B03, e a equipe atual mantém a responsabilidade até o novo aceite (RN-B03).
+
+### Fluxos de exceção
+- **1e.** Caso ainda sem aceite. A triagem só começa após a equipe assumir em UC-B03.
+- **2e.** A equipe não tem permissão para o caso. O sistema recusa a consulta e não exibe dados restritos.
+
+### Resultado esperado
+Avaliação técnica registrada, com justificativa e relato inicial preservado. Conforme o resultado, o caso pode seguir para acompanhamento, repasse ou encerramento pelas condições das respectivas regras.

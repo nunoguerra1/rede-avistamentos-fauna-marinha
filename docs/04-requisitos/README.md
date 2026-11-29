@@ -3,7 +3,7 @@
 Um arquivo por módulo:
 
 - [Módulo A — Avistamentos](modulo-a.md)
-- Módulo B — Encalhes (`modulo-b.md`, no PR do parceiro)
+- [Módulo B — Encalhes](modulo-b.md)
 
 ## Como os requisitos foram escritos
 

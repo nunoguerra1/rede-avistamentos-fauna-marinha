@@ -10,10 +10,10 @@ Fonte editável: `diagramas/src/casos-de-uso.puml`.
 
 Decisões de modelagem:
 
-- Os casos de uso do Módulo B (UC-B01 e UC-B02) e seus atores são **provisórios**: o parceiro define e ajusta no PR dele.
+- Os casos de uso e atores do Módulo B (UC-B01 a UC-B10) foram definidos pelo parceiro; o diagrama integrado em `diagramas/` é o vigente.
 - Operador de turismo e voluntário são **tipos** de observador (RF-A07), não atores separados.
 - O SIMBA não aparece como ator porque não há integração técnica nesta versão (RES-A02).
-- `UC-A04` inclui `UC-B01` (INT-01): encaminhar um animal em terra ao fluxo de encalhes executa o reporte de encalhe. A confirmar com o parceiro.
+- `UC-A04` inclui `UC-B04` (INT-01): encaminhar um animal em terra executa o recebimento do encaminhamento no Módulo B.
 - `UC-A08` estende `UC-A07`: pedir informação adicional só acontece quando o validador considera o registro insuficiente.
 
 ## 2. Catálogo de casos de uso

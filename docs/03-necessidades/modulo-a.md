@@ -11,7 +11,7 @@
 | NEC-A02 | Registrar um avistamento rapidamente, mesmo com informação incompleta, para não desistir de registrar no momento | ENV01, ENV03 | HIP | HIP |
 | NEC-A03 | Que o registro traga as informações mínimas para identificar e validar o animal (onde, quando, o que foi visto, evidência visual), para o validador não precisar recontatar quem registrou | ENV04 | ACH04; [R6] | INF |
 | NEC-A04 | Distinguir registros já validados dos ainda não validados, para usar os dados com a confiança adequada | ENV04, ENV05 | [R7]; HIP04 | INF |
-| NEC-A05 | Saber que o registro foi recebido e, quando aplicável, receber a confirmação da espécie, para se sentir ouvido e aprender | ENV01, ENV03 | HIP; pergunta 7 do T2 | HIP |
+| NEC-A05 | Saber que o registro foi recebido e, quando aplicável, receber a confirmação da espécie, para se sentir ouvido e aprender | ENV01, ENV03 | HIP | HIP |
 | NEC-A06 | Receber os registros em campos padronizados e compatíveis com os usados pelos sistemas existentes, para não refazer a organização dos dados | ENV05, ENV07 | [R1]; [R6] | INF |
 | NEC-A07 | Registrar vários avistamentos de uma mesma saída sem repetir os dados comuns, para não atrapalhar a operação | ENV02 | ACH02 | INF |
 | NEC-A08 | Ter proteção dos dados pessoais de quem registra e da localização de animais ou áreas sensíveis, para evitar riscos às pessoas e aos animais | ENV01 a ENV05 | DUV04; legislação de proteção de dados | INF |

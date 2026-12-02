@@ -17,6 +17,7 @@
 | Codex (OpenAI) | Identificação dos atores, catálogo, descrições textuais e proposta de integração PlantUML para Encalhes | Item 11 de `PLANO-DE-PRS.md` (`docs/06-casos-de-uso/modulo-b.md` e índice da etapa). Proposta do item 9 em cópia temporária de `diagramas/src/casos-de-uso.puml` | O Codex conferiu a cobertura dos RF, os vínculos com regras e requisitos, a sintaxe PlantUML e a imagem da prévia. Revisão cruzada pelo colega pendente. |
 | Codex (OpenAI) | Integração dos catálogos de casos de uso, modelagem PlantUML, geração e inspeção do PNG | Item 9 de `PLANO-DE-PRS.md` (`diagramas/src/casos-de-uso.puml`, `diagramas/export/casos-de-uso.png` e `docs/06-casos-de-uso/`) | Conferência dos 23 casos de uso, dos atores, das setas, da sintaxe e da correspondência entre o PlantUML e o PNG. Revisão conjunta de INT-01 pendente. |
 | Claude (Anthropic) | Rascunho das matrizes de rastreabilidade e das verificações do Módulo A | PR 9 (`docs/07-rastreabilidade/modulo-a.md`) | Conferência cruzada entre as tabelas de requisitos e casos de uso e revisão cruzada pelo parceiro pendente |
+| Claude (Anthropic) | Pré-auditoria do Módulo B: leitura dos artefatos, rascunho dos defeitos com evidência e do resultado por artefato | PR 12 (`docs/08-auditoria/`) | Cada evidência foi conferida pelo auditor nos arquivos; consequência e ação são avaliadas pelo auditor e discutidas com o autor |
 
 Declaração: a equipe revisa, adapta e assume a responsabilidade por todos os artefatos entregues.
 Nenhuma entrevista, observação ou validação que não ocorreu é apresentada como real.

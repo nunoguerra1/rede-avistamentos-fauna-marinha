@@ -3,7 +3,7 @@
 Um arquivo por módulo:
 
 - [Módulo A — Avistamentos](modulo-a.md)
-- Módulo B — Encalhes (`modulo-b.md`, no PR do parceiro)
+- [Módulo B — Encalhes](modulo-b.md)
 
 Relações registradas: **necessidade → requisito → caso de uso**, com a situação da revisão.
 Na consolidação (etapa 9), as matrizes dos dois módulos serão reunidas em uma só.

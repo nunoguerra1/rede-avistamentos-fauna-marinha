@@ -7,7 +7,7 @@ Um arquivo por módulo:
 
 O diagrama geral é único e fica em `diagramas/`. O código-fonte está em `diagramas/src/casos-de-uso.puml`
 e a imagem em `diagramas/export/casos-de-uso.png`.
-Os casos provisórios de Encalhes permanecem no diagrama até a consolidação conjunta (item 9 do plano).
+O PlantUML e o PNG apresentam a proposta integrada do item 9. O vínculo entre UC-A04 e UC-B04 depende do alinhamento conjunto de INT-01.
 
 ## Conferências da professora (aplicadas ao diagrama)
 

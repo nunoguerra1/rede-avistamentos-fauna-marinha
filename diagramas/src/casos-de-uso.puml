@@ -1,11 +1,12 @@
 @startuml
 title Diagrama de casos de uso - Rede de Registro de Avistamentos e Encalhes de Fauna Marinha
 top to bottom direction
+skinparam linetype polyline
 skinparam shadowing false
 skinparam dpi 200
 skinparam packageStyle rectangle
 skinparam nodesep 20
-skinparam ranksep 45
+skinparam ranksep 36
 skinparam usecase {
   BackgroundColor #FFFFFF
   BorderColor #1F4E79
@@ -17,6 +18,7 @@ actor "Validador" as VAL
 actor "Administrador" as ADM
 actor "Instituição de\nmonitoramento" as INS
 actor "Equipe de resposta\n(Módulo B)" as EQP
+actor "Coordenação\n(Módulo B)" as COO
 
 rectangle "Rede de Registro de Avistamentos e Encalhes" {
 
@@ -36,34 +38,79 @@ rectangle "Rede de Registro de Avistamentos e Encalhes" {
     usecase "UC-A12\nConsultar indicadores\nde observadores" as UCA12
   }
 
-  package "Módulo B - Encalhes (provisório)" {
+  package "Módulo B - Encalhes" {
     usecase "UC-B01\nReportar encalhe" as UCB01
     usecase "UC-B02\nAcompanhar caso" as UCB02
+    usecase "UC-B03\nEncaminhar e assumir\naviso" as UCB03
+    usecase "UC-B04\nReceber encaminhamento\nde Avistamentos" as UCB04
+    usecase "UC-B05\nRealizar triagem\nde ocorrência" as UCB05
+    usecase "UC-B06\nLiberar e consultar\nretorno do aviso" as UCB06
+    usecase "UC-B07\nEncerrar caso" as UCB07
+    usecase "UC-B08\nVincular avisos\nduplicados" as UCB08
+    usecase "UC-B09\nConsultar resumo\noperacional" as UCB09
+    usecase "UC-B10\nPropor retorno\na Avistamentos" as UCB10
   }
 }
 
-OBS --> UCA02
-OBS --> UCA01
-OBS --> UCA09
-OBS --> UCA08
-OBS --> UCA05
-VAL --> UCA07
-VAL --> UCA08
-VAL --> UCA13
-VAL --> UCA05
-ADM --> UCA10
-ADM --> UCA11
-ADM --> UCA12
-ADM --> UCA13
-ADM --> UCA05
-INS --> UCA05
-INS --> UCA06
-EQP --> UCB01
-EQP --> UCB02
+OBS -left-> UCA02
+OBS -[norank]-> UCA01
+OBS -[norank]-> UCA09
+OBS -[norank]-> UCA08
+OBS -[norank]-> UCA05
+VAL -down-> UCA07
+VAL -down-> UCA08
+VAL -down-> UCA13
+VAL -down-> UCA05
+ADM -down-> UCA10
+ADM -down-> UCA11
+ADM -down-> UCA12
+ADM -down-> UCA13
+ADM -down-> UCA05
+INS -[norank]-> UCA05
+INS -up-> UCA06
+OBS -down-> UCB01
+OBS -[norank]-> UCB06
+EQP -up-> UCB02
+EQP -up-> UCB03
+EQP -up-> UCB05
+EQP -up-> UCB06
+EQP -up-> UCB07
+EQP -up-> UCB08
+EQP -up-> UCB10
+COO -up-> UCB03
+COO -up-> UCB09
+INS -right-> UCB09
 
 UCA03 .> UCA01 : <<extend>>
 UCA04 .> UCA01 : <<extend>>
 UCA08 .> UCA07 : <<extend>>
-UCA06 .> UCA05 : <<include>>
-UCA04 .> UCB01 : <<include>>
+UCA06 .right.> UCA05 : <<include>>
+' INT-01 a confirmar em revisão conjunta.
+UCA04 .down.> UCB04 : <<include>>
+
+' Ajustes de posicionamento (links ocultos sem significado UML)
+UCA12 -[hidden]right-> UCA11
+UCA11 -[hidden]right-> UCA10
+UCA10 -[hidden]right-> UCA13
+UCA13 -[hidden]right-> UCA07
+UCA07 -[hidden]right-> UCA08
+UCA08 -[hidden]right-> UCA05
+UCA04 -[hidden]right-> UCA01
+UCA01 -[hidden]right-> UCA03
+UCA03 -[hidden]right-> UCA02
+UCA02 -[hidden]right-> UCA09
+UCA12 -[hidden]down-> UCA04
+UCA06 -[hidden]down-> UCA09
+
+UCB04 -[hidden]right-> UCB01
+UCB01 -[hidden]right-> UCB06
+UCB10 -[hidden]right-> UCB08
+UCB08 -[hidden]right-> UCB07
+UCB07 -[hidden]right-> UCB05
+UCB05 -[hidden]right-> UCB02
+UCB02 -[hidden]right-> UCB03
+UCB03 -[hidden]right-> UCB09
+UCB04 -[hidden]down-> UCB10
+UCB06 -[hidden]down-> UCB09
+
 @enduml

@@ -26,7 +26,7 @@ Decisões de modelagem:
 | UC-A04 | Encaminhar animal em terra ao fluxo de encalhes | Observador | RF-A06 | RN-A07 |
 | UC-A05 | Consultar registros | Observador, Validador, Administrador, Instituição de monitoramento | RF-A14 | RN-A08, A09, A10 |
 | UC-A06 | Exportar registros validados | Instituição de monitoramento | RF-A15 | — |
-| UC-A07 | Validar registro | Validador | RF-A10, A11, A13 | RN-A01, A02, A03, A08, A11 |
+| UC-A07 | Validar registro | Validador | RF-A10, A11 | RN-A01, A02, A03, A08, A11 |
 | UC-A08 | Solicitar e fornecer informação adicional | Validador, Observador | RF-A12 | — |
 | UC-A09 | Acompanhar resultado da validação | Observador | RF-A09 | — |
 | UC-A10 | Gerenciar validadores e instituições | Administrador | RF-A16 | RN-A02 |
@@ -61,10 +61,10 @@ Os requisitos não funcionais (RNF-A01 a A09) são transversais e não pertencem
 ### Fluxos alternativos
 - **4a.** O observador anexa foto ou vídeo: executa UC-A03 (extensão).
 - **4b.** O observador marca "animal na areia": executa UC-A04; o registro não segue para a validação de avistamento (RN-A07).
-- **9a.** O observador quer registrar outro avistamento da mesma saída: o sistema oferece um novo registro com data, local de partida e observador já preenchidos (RF-A05).
+- **9a.** O observador quer registrar outro avistamento da mesma saída: o sistema oferece um novo registro com data, local e observador do registro anterior já preenchidos (RF-A05).
 
 ### Fluxos de exceção
-- **1e.** Observador não cadastrado: o sistema o leva ao UC-A02.
+- **1e.** Observador não cadastrado: o sistema informa que o cadastro é necessário, e o registro só prossegue depois do UC-A02, executado como caso de uso separado.
 - **7e.** Campo obrigatório em branco: o sistema indica o campo e não cria o registro.
 - **7f.** Data e hora posterior ao momento do registro: o sistema recusa e informa o motivo (RN-A06).
 - **7g.** Grupo de fauna não aceito: o sistema informa que apenas cetáceos e tartarugas marinhas são aceitos (RN-A05).
@@ -82,13 +82,13 @@ Avistamento armazenado, identificável e disponível na fila do validador.
 | Ator principal | Validador |
 | Pré-condições | Validador aprovado por um administrador (RN-A02) e ao menos um registro pendente |
 | Pós-condições (sucesso) | Registro com status atualizado; validador, data e hora registrados; observador informado do resultado |
-| Requisitos relacionados | RF-A10, RF-A11, RF-A13, RF-A09; RN-A01, RN-A02, RN-A03, RN-A08, RN-A11 |
+| Requisitos relacionados | RF-A10, RF-A11, RF-A09; RN-A01, RN-A02, RN-A03, RN-A08, RN-A11 |
 
 ### Fluxo principal
 1. O validador solicita a fila de registros pendentes.
 2. O sistema lista os registros, com os que têm mídia antes dos demais (RF-A10, RN-A11).
 3. O validador seleciona um registro.
-4. O sistema exibe os dados, a mídia e os alertas de possível duplicidade (RF-A13).
+4. O sistema exibe os dados e a mídia do registro.
 5. O validador confere a espécie e as demais informações.
 6. O validador marca o registro como "validado", informando a espécie confirmada.
 7. O sistema atualiza o status, registra validador, data e hora (RF-A11) e informa o observador (RF-A09).
@@ -96,7 +96,6 @@ Avistamento armazenado, identificável e disponível na fila do validador.
 ### Fluxos alternativos
 - **6a.** O validador rejeita o registro, informando o motivo (RN-A08).
 - **6b.** O validador considera o registro insuficiente: executa UC-A08 (extensão) e o registro fica "necessita mais informação".
-- **6c.** O registro é duplicado: o validador decide unir ou manter os registros.
 - **6d.** O registro é sensível: executa UC-A13.
 
 ### Fluxos de exceção

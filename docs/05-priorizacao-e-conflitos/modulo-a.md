@@ -4,7 +4,7 @@
 
 ## 1. Técnica e critérios
 
-Técnica: **MoSCoW** (Must = essencial, Should = importante, Could = desejável). Critérios, nesta ordem:
+Técnica: **MoSCoW** (Must = essencial, Should = importante, Could = desejável, Won't = fora desta versão). Critérios, nesta ordem:
 
 1. **Fluxo central:** é indispensável para registrar, validar e consultar um avistamento?
 2. **Dependência:** outros requisitos dependem dele?
@@ -29,7 +29,7 @@ Prioridades refletem **decisões da equipe**, não necessidades confirmadas por 
 | RF-A10 | Must | Sem fila não há validação |
 | RF-A11 | Must | Núcleo da validação (RN-A01) |
 | RF-A12 | Should | Reduz rejeições por falta de dado |
-| RF-A13 | Could | Qualidade, mas depende do valor de duplicidade ainda indefinido (DUV07) |
+| RF-A13 | Won't | Retirado após a auditoria (DEF-A05): faltam o efeito da união e o valor de duplicidade; o Módulo B trata duplicidade em RF-B08 |
 | RF-A14 | Must | Consulta é objetivo do módulo |
 | RF-A15 | Could | Útil à pesquisa e ao uso com o SIMBA; não essencial na v1 |
 | RF-A16 | Must | Sem validadores aprovados não há validação (RN-A02) |
@@ -56,7 +56,7 @@ Prioridades refletem **decisões da equipe**, não necessidades confirmadas por 
 
 ## 4. Conflitos e decisões
 
-| ID | Conflito | Alternativas consideradas | Decisão | Justificativa e pendência |
+| ID | Conflito | Alternativas consideradas | Decisão (proposta, a confirmar pelo parceiro) | Justificativa e pendência |
 |---|---|---|---|---|
 | CON-A01 | Rapidez de quem registra x informação mínima do validador | (a) só local e hora; (b) local, hora e grupo; (c) formulário completo obrigatório | (b) Campos obrigatórios: local, data e hora, grupo (RN-A04). Demais campos opcionais | Equilibra rapidez e validação. Pendente: confirmar com um validador real qual o mínimo útil |
 | CON-A02 | Consultar registros por local x proteger localização sensível | (a) tudo público; (b) tudo restrito; (c) precisão reduzida para sensíveis | (c) RN-A10 e RF-A19 | Mantém a consulta aberta e protege casos sensíveis. Pendente: quem define o que é sensível (validador ou administrador, DEC-A03) |

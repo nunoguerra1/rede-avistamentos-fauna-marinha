@@ -84,6 +84,7 @@ INS -right-> UCB09
 UCA03 .> UCA01 : <<extend>>
 UCA04 .> UCA01 : <<extend>>
 UCA08 .> UCA07 : <<extend>>
+UCA13 .> UCA07 : <<extend>>
 UCA06 .right.> UCA05 : <<include>>
 ' INT-01 a confirmar em revisão conjunta.
 UCA04 .down.> UCB04 : <<include>>

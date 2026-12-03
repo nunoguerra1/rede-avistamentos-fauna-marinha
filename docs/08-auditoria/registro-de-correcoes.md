@@ -3,7 +3,7 @@
 Para cada defeito: decisão do autor do artefato (aceita, rejeita ou investiga), justificativa, onde a correção foi feita e a
 situação final (corrigido, pendente, aceito com justificativa ou não aplicável).
 
-## Módulo A (decisões de Nuno Guera; auditoria de José Luiz)
+## Módulo A (decisões de Nuno Guerra; auditoria de José Luiz)
 
 | DEF | Decisão | Justificativa | Correção | Situação final |
 |---|---|---|---|---|
@@ -23,7 +23,7 @@ situação final (corrigido, pendente, aceito com justificativa ou não aplicáv
 | DEF-A14 | Aceita | A coluna "Decisão" não indicava que dependia do parceiro; método de MoSCoW diferente do B | Etapa 5 do A | Corrigido no Módulo A; padronização com o B no `consolidado.md` |
 | DEF-A15 | Aceita com justificativa | O administrador pode remover registros (RF-A17); correção e exclusão pelo titular dependem de decisão de escopo | Pendência na etapa 4 | Aceito com justificativa (limitação) |
 
-## Módulo B (decisões de José Luiz; auditoria de Nuno Guera)
+## Módulo B (decisões de José Luiz; auditoria de Nuno Guerra)
 
 | DEF | Decisão | Justificativa | Correção | Situação final |
 |---|---|---|---|---|

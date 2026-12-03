@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<!-- saved from url=(0109)https://moodle.utfpr.edu.br/pluginfile.php/3941326/mod_resource/content/1/Projeto_Do_Requisito_ao_Modelo.html -->
+<html lang="pt-BR"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Do Requisito ao Modelo</title>
+<style>
+:root{
+  --ink:#293247; --muted:#626b7e; --paper:#fffdfb; --lav:#e9e3f8;
+  --pink:#f8e2e8; --mint:#dff1e9; --blue:#e1edf9; --peach:#fbe9d9;
+  --lilac:#b9a8df; --rose:#d99aaf; --green:#85bba6; --line:#e9e5ed;
+  --shadow:0 14px 40px rgba(59,52,83,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#f8f6fb;color:var(--ink);font:16px/1.72 "Segoe UI",Arial,sans-serif}
+a{color:#66539a;text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:#47376f}
+.wrap{width:min(1120px,92%);margin:auto}
+.hero{position:relative;overflow:hidden;padding:62px 0 48px;background:linear-gradient(125deg,#e8e1f7 0%,#f9e8ed 52%,#e2f1eb 100%);border-bottom:1px solid #e7deef}
+.hero:before,.hero:after{content:"";position:absolute;border-radius:50%;pointer-events:none}
+.hero:before{width:330px;height:330px;right:-75px;top:-120px;background:rgba(255,255,255,.38)}
+.hero:after{width:210px;height:210px;left:-80px;bottom:-130px;background:rgba(255,255,255,.4)}
+.hero-inner{position:relative;z-index:1;max-width:850px}
+.kicker{display:inline-flex;align-items:center;gap:9px;padding:6px 13px;border:1px solid rgba(95,78,132,.18);border-radius:99px;background:rgba(255,255,255,.55);font-size:.78rem;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:#655583}
+h1,h2,h3{line-height:1.2;letter-spacing:-.025em}
+h1{font-size:clamp(2.35rem,6vw,4.5rem);margin:20px 0 12px;max-width:780px}
+.subtitle{font-size:clamp(1.05rem,2.5vw,1.35rem);max-width:760px;color:#4f566b}
+.hero-meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.pill{padding:8px 12px;border-radius:12px;background:rgba(255,255,255,.72);font-size:.9rem;border:1px solid rgba(255,255,255,.8)}
+.ribbon{margin-top:24px;display:flex;gap:10px;align-items:center;color:#655583;font-weight:700}
+.ribbon .bow{font-size:1.6rem;line-height:1}
+main{padding:32px 0 70px}
+.layout{display:grid;grid-template-columns:245px minmax(0,1fr);gap:30px;align-items:start}
+nav{position:sticky;top:18px;background:#fff;border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:var(--shadow)}
+nav h2{font-size:1rem;margin:0 0 12px}
+nav ol{padding-left:21px;margin:0}
+nav li{padding:5px 0;color:var(--muted);font-size:.91rem}
+nav a{text-decoration:none;color:inherit}
+nav a:hover{color:#66539a}
+.content{min-width:0}
+section{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:clamp(22px,4vw,38px);margin-bottom:22px;box-shadow:var(--shadow);scroll-margin-top:20px}
+.eyebrow{color:#8c729e;font-size:.78rem;text-transform:uppercase;font-weight:800;letter-spacing:.11em;margin:0 0 7px}
+h2{font-size:clamp(1.55rem,3vw,2.1rem);margin:0 0 18px}
+h3{font-size:1.18rem;margin:25px 0 9px}
+p{margin:0 0 14px}
+.lead{font-size:1.08rem;color:#4d5669}
+.callout{padding:17px 19px;border-radius:15px;margin:18px 0;background:var(--lav);border-left:4px solid var(--lilac)}
+.callout.pink{background:var(--pink);border-color:var(--rose)}
+.callout.mint{background:var(--mint);border-color:var(--green)}
+.callout.blue{background:var(--blue);border-color:#8bb5dc}
+.callout.peach{background:var(--peach);border-color:#d9ad83}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0}
+.card{padding:18px;border-radius:16px;border:1px solid var(--line);background:#fff}
+.card .symbol{font-size:1.35rem}
+.card h3{margin:8px 0;font-size:1.08rem}
+.card p:last-child{margin-bottom:0}
+.small{font-size:.91rem;color:var(--muted)}
+ul,ol{padding-left:24px}
+li{margin:5px 0}
+table{width:100%;border-collapse:separate;border-spacing:0;margin:17px 0;border:1px solid var(--line);border-radius:13px;overflow:hidden;font-size:.94rem}
+th,td{text-align:left;vertical-align:top;padding:12px 13px;border-bottom:1px solid var(--line)}
+th{background:#eee9f8;font-weight:800}
+tr:last-child td{border-bottom:0}
+tr:nth-child(even) td{background:#fffafc}
+.step{display:grid;grid-template-columns:50px 1fr;gap:14px;margin:22px 0}
+.stepno{width:44px;height:44px;display:grid;place-items:center;background:var(--lav);border-radius:14px;font-weight:900;color:#655583}
+.step h3{margin:2px 0 8px}
+.example{border:1px dashed #c7b8e4;background:#fcfaff;border-radius:14px;padding:16px;margin:14px 0}
+.example strong{color:#5f4c8c}
+.tag{display:inline-block;padding:3px 9px;border-radius:99px;background:var(--mint);font-size:.82rem;font-weight:700;margin:3px 4px 3px 0}
+.checklist{list-style:none;padding:0}
+.checklist li{padding-left:30px;position:relative;margin:10px 0}
+.checklist li:before{content:"□";position:absolute;left:3px;top:-1px;font-size:1.25rem;color:#8b75b4}
+footer{padding:28px 0 45px;text-align:center;color:var(--muted);font-size:.9rem}
+hr{border:0;border-top:1px solid var(--line);margin:24px 0}
+@media(max-width:850px){.layout{grid-template-columns:1fr}nav{position:static}nav ol{columns:2}}
+@media(max-width:560px){.grid{grid-template-columns:1fr}nav ol{columns:1}.hero{padding:42px 0 35px}section{border-radius:17px}.step{grid-template-columns:40px 1fr;gap:10px}.stepno{width:36px;height:36px}}
+@media print{body{background:white;font-size:11pt}.hero{padding:28px 0;background:#eee9f8!important;print-color-adjust:exact}.layout{display:block}nav{position:static;box-shadow:none;margin-bottom:18px}section{box-shadow:none;break-inside:avoid;margin-bottom:12px;padding:22px}.hero:before,.hero:after{display:none}a{color:inherit;text-decoration:none}footer{padding:10px}}
+</style>
+<style>:root .inset-x-0[x-data="adblockBanner()"], :root #hero a[download="Unicore.zip"], :root body > div[data-captcha-enable="true"] > div.cleanslate[id^="google-captcha-"] > div.captcha-box, :root html > #__cf_challenge_host__, :root html[data-scrapbook-source][data-scrapbook-create][data-scrapbook-title] > body.no-js > div.main-wrapper[role="main"] > div.main-content, :root html > body.body > div.container > div.content > form > table.optoutForm, :root html > body > div.container > form#unsubscribe-form[onsubmit="submitUnsubscribeForm(event)"], :root html[lang] > body:not([class]):not([id]):not([style]) > div.background-container > div.container > div.captcha-box, :root #plcontent > #bw-cf-root, :root body[data-m][style] > footer ~ #plcontent > #plgate, :root div.grid[aria-hidden="true"]:not([id]):not([style]) + main:not([class]):not([id]):not([style]) ~ div[style="position: fixed; inset: 0px; z-index: 2147483647;"]:not([class]):not([id]), :root html[data-page="macos-download"] > body[data-platform="macos"] > .app_wrap, :root body > .main-wrapper > .main-content > .intro > .checkbox-window, :root html > .cfmd-shadow-host, :root .wp-singular > iframe[srcdoc][allowfullscreen][allow*="clipboard-write"][style*="2147483647"], :root html > #nc-cover:not(body), :root body > .cf-root, :root .cjs-container > #checkbox-window, :root .wp-singular > div[data-sm][style*="2147483647"] > iframe[style*="100%"][allow*="clipboard-write"], :root #ipBar + .main, :root #mainBtn[onclick="startVerify()"], :root #turnstile[onclick="handleClick()"], :root body > .page > .verify-row, :root body > .page > #mainVerifyRow, :root body.wp-singular > div[id$="-overlay"] > div[id$="-container"] > div[class*="-container"] > div[id$="-checkbox-window"], :root html[lang] > body.ishome > div.adult + main.main, :root .flex a[href^="https://s.smartfloralab.com/"], :root div[data-ad-slot-name], :root .post-template-default a[href^="https://go."][href*="/smartpop/"], :root .container a[title="AI Jerk OFF"][href][target="_blank"], :root body > #mdl-register.modal.anm-e.regnow, :root .flex a[href^="http://adpostup.com/"], :root #app-root ~ a[href][target="_blank"][style="position: fixed;top: 0;left: 0;width: 100%;height: 100%;display: block;z-index: 9999999;cursor: auto"], :root #wrapper ~ a[href][target="_blank"][style="position: fixed;top: 0;left: 0;width: 100%;height: 100%;display: block;z-index: 9999999;cursor: auto"], :root .header ~ div[style^="position:fixed;inset:0;z-index:2147483647;background:black;opacity:0.01;height:"], :root #app a[href^="https://t.nettrck.store/"], :root img[width="728"][height="90"], :root button.btn[data-openuri*="/4/"], :root #adbtm[onclick="badr();"], :root a[href^="https://www.polybuzz.ai/"] img.responsive-image, :root .kln > a[href^="https://www.polybuzz.ai/"], :root html[lang][style^="--main-bg-color"] > body:not([class]):not([id]) > div#container[style="visibility: visible;"] > div#banner[style="opacity:0"] ~ main:not([class]):not([id]) > div#message, :root #donate > a[href][style][onclick="thank_you()"][target="_blank"][rel="nofollow"], :root .container a[href^="https://insensitiveshoweraudible.com/"], :root .jwplayer ~ div[style="position:absolute;top:0;left:0;width: 100%;height: 100%;z-index:2147483647"], :root div[style^="position: fixed; inset: 0px; z-index: 2147483647; background: black; opacity: 0.01"], :root .skel-layers-fixed a[href*=".com/smartpop/"], :root [style^="position: fixed; inset: 0px; z-index: 2147483647; background-color: transparent; pointer-events: auto; cursor: auto; margin: 0px; padding: 0px; display: block;"], :root body.glue-body > #cf-modal-overlay, :root .ads-iframe:not([style="position: absolute; left: -10px; top: -10px;"]), :root .ad-content:not(:empty), :root div[style="position: fixed; display: block; width: 100%; height: 100%; inset: 0px; background-color: rgba(0, 0, 0, 0); z-index: 300000;"], :root #weatherad:not(:empty), :root #topbannerad:not(:empty), :root #topBannerAd:not(:empty), :root #ad_img:not(:empty), :root #adContext:not(:empty), :root .ad-300x250:not(.ads), :root [data-ad-width]:not([style$="left: -10000px !important; top: -1000px !important;"]):not(.adsbygoogle), :root .adunit:not(.text-ad), :root .adslot_1:not(.text-ad), :root #ads-footer:not([style^="position: absolute; left: -5000px"]), :root a.tdn[href^="https://landing.brazzersnetwork.com/"], :root #ads-1:not([style^="position: absolute; left: -5000px"]), :root #adframe:not(frameset):not([style^="position: absolute; left: -5000px"]), :root #ad_slot:not([style^="position: absolute; left: -5000px"]), :root #ad_big:not([style^="position: absolute; left: -5000px"]), :root #ad_area:not([style^="position: absolute; left: -5000px"]), :root #ad_300:not([style^="position: absolute; left: -5000px"]), :root a[dontfo=""][style$="position: absolute; z-index: 2147483647;"], :root [href^="https://join.enjoyx.com/track/"], :root a[href*=".click/?z="][href*="&n"], :root [href^="//taghaugh.com/"], :root div[class$="player-promo-col"], :root [href^="https://www.safestcontentgate.com/"], :root [href^="//cadsecs.com/"], :root [href^="//mellowads.com/"], :root .cjs-container > #verify-window, :root [href^="https://fireads.online/"], :root html[lang="vi"] .sspp-area, :root html[lang="tr"] > body.has-footer-ad.has-pageskin-desktop a.pageskin-desktop-wrapper, :root html[lang="tr"] #aa-wp .container-ads-adjustment, :root body > a.visible[id][href][target="_blank"], :root body > div[style="position: fixed; inset: 0px; z-index: 2147483647; background: transparent; cursor: pointer;"], :root #videojs ~ div[style="position: absolute; top: 0px; left: 0px; width: 100%; height: 100%; z-index: 2147483646;"], :root html > #bw-rc-host, :root .close-btn4[onclick="closeAd4()"], :root .close-btn3[onclick="closeAd3()"], :root .close-btn[onclick="closeAd()"], :root #go-to-top + div[id][class], :root .bb ~ main#container .containerAds, :root #midadd:not(:empty), :root #adzerk:not(:empty), :root #advert-header:not(:empty), :root div.card > div#cbRow.checkbox-row[onclick="startVerify()"], :root #tongkatlol ~ script[src^="/shrinke/js/"] ~ .main-content-box > div[style="width:100%;height:110px"], :root body > div[style$="z-index: 2147483647; top: 0px; left: 0px; position: fixed; display: block;"], :root html > body > div.container.m-p > #checkbox-window.checkbox-window, :root .container a[href^="https://seduced.com"][href*="ref="], :root #kt_player .fp-brand, :root a[id][href="https://toolkitspro.com"][rel^="noopener noreferrer"], :root #kt_player #ads_iframe, :root .header-container a[href^="https://candyai.gg/"], :root [src^="//dombnrs.com/"], :root #kt_player ~ #sp-player, :root [href^="https://klsdee.com/"], :root [href^="//producebreed.com/"], :root #modern-player-root ~ div[id^="custom-invisible-overlay-"][class^="custom-popup-overlay-"], :root [href="//xxxrevpushclcdu.com/app.webp"], :root [href^="https://adult.xyz/"], :root .code-block a[href^="https://ewxerd.site/"], :root [href^="https://popcash.net/"], :root a[href^="http://www.poweredbyliquidfire.mobi/"], :root [href^="https://t.mobtyb.com/"], :root [data-lnguri*="vipbox"], :root .reklama:not(.ads), :root a[href^="https://syndication.exdynsrv.com/splash.php"], :root [href*="/afu.php"], :root span[id^="ezoic-pub-ad-placeholder-"], :root ins.adsbygoogle[data-ad-slot], :root ins.adsbygoogle[data-ad-client], :root img[src^="https://s-img.adskeeper.com/"], :root #download a[download="Unicore.zip"], :root guj-ad, :root body[data-clipboard-code] > .main-wrapper, :root gpt-ad, :root div#spot-holder.spot-holder[style="display: block;"], :root div[ow-ad-unit-wrapper], :root div[id^="zergnet-widget"], :root html[lang] > body:not([class]):not([id]):not([style]) > div.container > div.recaptcha-box, :root div[id^="vuukle-ad-"], :root div[id^="taboola-stream-"], :root div[id^="sticky_ad_"], :root div[id^="st"][style^="z-index: 999999999;"], :root div[id^="rc-widget-"], :root html > body > div.content > dl > dd.dd1 > div.min_sider > form#form1[action="unsubscribe.php"], :root div[id^="mrec-leaderboard-"], :root div[id^="gpt_ad_"], :root div[id^="ezoic-pub-ad-"], :root .code-block a[target="_blank"][href^="https://"][href*=".com/"][href*="?key="], :root div[id^="dfp-ad-"], :root div[id^="crt-"][style], :root div[id^="adspot-"], :root a[onclick="openAuc();"], :root ps-connatix-module, :root div[id^="ad_position_"], :root [data-ad-module]:not([style$="left: -10000px !important; top: -1000px !important;"]):not(.adsbygoogle), :root a[id][href="https://chpadblock.com/"][rel^="noopener noreferrer"], :root div[id^="ad-div-"], :root div[id*="ScriptRoot"], :root div[id*="MarketGid"], :root #banner468:not([style^="position: absolute; left: -5000px"]), :root div[data-id-advertdfpconf], :root div[data-dfp-id], :root div[style="top: 0px; left: 0px; width: 1287px; height: 500px; position: fixed; z-index: 2147483647;"], :root hl-adsense, :root div[data-contentexchange-widget], :root div[data-alias="300x250 Ad 2"], :root div[data-adzone], :root #buy-sell-ads:not(:empty), :root div[data-adunit-path], :root div[data-adname], :root div[data-ad-targeting], :root div[data-ad-region], :root div[data-ad-placeholder], :root div[aria-label="Ads"], :root .google-ad:not(.testAd), :root display-ads, :root #ad_space:not([style^="position: absolute; left: -5000px"]), :root display-ad-component, :root atf-ad-slot, :root aside[id^="adrotate_widgets-"], :root div[style^="position:fixed;inset:0px;z-index:2147483647;background:black;opacity:0.01"], :root aside[aria-label="retailmedia.complimentarySponsored"], :root html[lang] > body#body > * > div.cvh.BlockClicksActivityBusy, :root amp-fx-flying-carpet, :root amp-embed[type="taboola"], :root html > #nochain-demo-frame:not(body), :root html[lang="tr"] #aa-wp .rnd-ads-adjustment, :root amp-connatix-player, :root div[id^="google_dfp_"], :root ad-slot, :root a[href^="https://www.purevpn.com/"][href*="&utm_source=aff-"], :root a[href^="https://www.onlineusershielder.com/"], :root html[lang="tr"] > body.has-footer-ad.has-pageskin-desktop a.pageskin-click-right, :root a[href^="https://financeads.net/tc.php?"], :root a[href^="https://www.mrskin.com/tour"], :root a[href^="https://www.infowarsstore.com/"] > img, :root a[href^="https://www.highperformancecpmgate.com/"], :root amp-ad, :root a[href^="https://www.highcpmrevenuenetwork.com/"], :root a[href^="https://www.get-express-vpn.com/offer/"], :root a[href^="https://lnkxt.bannerator.com/"], :root a[href^="https://www.geekbuying.com/dynamic-ads/"], :root #cmdTextDisplay ~ *, :root [href^="https://groorsoa.net/"], :root a[href*=".sadbaguette.com/"], :root a[href^="https://www.financeads.net/tc.php?"], :root a[href^="https://www.effectiveratecpm.com/"], :root [href^="https://www.herbanomic.com/"] > img, :root a[href^="https://www.dql2clk.com/"], :root [data-template-type="nativead"], :root a[href^="https://www.adultempire.com/"][href*="?partner_id="], :root a[href^="https://www.nutaku.net/signup/landing/"], :root a[href^="https://www.dating-finder.com/signup/?ai_d="], :root a[href^="https://wolf-327b.com/"], :root body > .content-wrapper > .cf-wrap, :root [data-ad-manager-id]:not([style$="left: -10000px !important; top: -1000px !important;"]):not(.adsbygoogle), :root a[href^="https://voluum.prom-xcams.com/"], :root a[href^="https://twinrdsyte.com/"], :root .category-ads:not(html):not(body):not(.post), :root a[href^="https://twinrdsrv.com/"], :root [href="https://snvhost.com/"], :root a[href^="https://trk.nfl-online-streams.club/"], :root a[href^="https://tracking.avapartner.com/"], :root a[href^="https://track.wg-aff.com"], :root a[href^="https://track.ultravpn.com/"], :root a[href^="https://track.afcpatrk.com/"], :root [href="https://t.me/Russia_Vs_Ukraine_War3"], :root a[href^="https://track.adform.net/"], :root a[href^="https://torguard.net/aff.php"] > img, :root .menu-item a[href^="https://go.rmhfrtnd.com"], :root [data-identity="adhesive-ad"], :root a[href^="https://tc.tradetracker.net/"] > img, :root a[href^="https://tatrck.com/"], :root [href^="https://zstacklife.com/"] img, :root a[href^="https://click.candyoffers.com/"], :root a[href^="https://t.aslnk.link/"], :root .container a[href^="https://go.mavrtracktor.com/"], :root a[onmousedown^="this.href='https://paid.outbrain.com/network/redir?"], :root a[href^="https://t.ajump1.com/"], :root a[href^="https://t.adating.link/"], :root a[href^="https://go.trackitalltheway.com/"], :root [href^="https://track.fiverr.com/visit/"] > img, :root a[href^="https://syndication.exoclick.com/"], :root a[href^="https://syndication.dynsrvtbg.com/"], :root div[data-alias="300x250 Ad 1"], :root a[href^="https://syndicate.contentsserved.com/"], :root a[href^="https://svb-analytics.trackerrr.com/"], :root a[onmousedown^="this.href='https://paid.outbrain.com/network/redir?"] + .ob_source, :root a[href^="http://www.iyalc.com/"], :root a[href^="https://claring-loccelkin.com/"], :root a[href^="https://stardomcoit.com/"], :root a[href^="https://track.aftrk5.com/"], :root a[href^="https://slkmis.com/"], :root a[href^="https://myclick-2.com/"], :root a[href^="https://sexynearme.com/"], :root a[href^="https://s.zlinkt.com/"], :root a[href^="https://s.zlinkr.com/"], :root bottomadblock, :root a[href^="https://s.zlinkd.com/"], :root a[href^="https://ad.doubleclick.net/"], :root a[href^="https://static.fleshlight.com/images/banners/"], :root a[href^="https://s.zlink7.com/"], :root a[href^="https://s.ma3ion.com/"], :root a[href^="https://www.privateinternetaccess.com/"] > img, :root a[href^="https://s.gentlefieldpattern.com/"], :root a[href^="https://s.eunow4u.com/"], :root a[href^="https://random-affiliate.atimaze.com/"], :root #downloadAd:not(:empty), :root #kt_player > div[style$="display: block;"][style*="inset: 0px;"], :root a[href^="https://quotationfirearmrevision.com/"], :root a[href^="https://pubads.g.doubleclick.net/"], :root a[href^="https://prf.hn/click/"][href*="/camref:"] > img, :root a[href^="https://www.dating-finder.com/?ai_d="], :root a[href^="https://serve.awmdelivery.com/"], :root a[href^="https://prf.hn/click/"][href*="/adref:"] > img, :root .page-layout a[href^="https://hashcounts.com/"], :root app-ad, :root [href^="https://ap.octopuspop.com/click/"] > img, :root a[href^="https://postback1win.com/"], :root html[lang] > body#body > * > div.cv-xwrapper > div.cvc > div.cv-inner, :root [href^="https://go.mavrtracktor.com/"], :root a[href^="https://a.adtng.com/"], :root a[href^="https://playnano.online/offerwalls/?ref="], :root a[href^="https://mmwebhandler.aff-online.com/"], :root a[href^="https://www.bet365.com/"][href*="affiliate="], :root a[href^="https://pb-track.com/"], :root a[href^="https://pb-front.com/"], :root a[href^="https://paid.outbrain.com/network/redir?"], :root a[href^="https://streamate.com/landing/click/"], :root div[class^="Adstyled__AdWrapper-"], :root a[href^="https://osfultrbriolenai.info/"], :root a[href^="https://upsups.click/"], :root .ad-placeholder:not(#detect, #detect_ad_empire, #filter_ads_by_classname, .adsbox), :root a[href^="https://ndt5.net/"], :root a[href^="https://natour.naughtyamerica.com/track/"], :root a.poly-title[href^="https://www.polybuzz.ai/"], :root a[href^="https://mediaserver.entainpartners.com/renderBanner.do?"], :root [data-ad-name], :root a[href^="https://loboclick.com/"], :root a[href^="https://lead1.pl/"], :root .cta-button[onclick="openUpdateModal()"], :root a[href^="https://landing.brazzersnetwork.com/"], :root a[href^="https://join.bannedsextapes.com/track/"], :root [href^="https://exi8ef83z9.com/"], :root a[href^="https://jaxofuna.com/"], :root a[href^="https://italarizege.xyz/"], :root .category-ad:not(html):not(body):not(.post), :root a[href^="https://s.happyleafmotion.com/"], :root a[href^="https://identicaldrench.com/"], :root #adsquare:not([style^="position: absolute; left: -5000px"]), :root a[href^="https://golinks.work/"], :root a[href^="https://go.xxxjmp.com"], :root [class^="div-gpt-ad"]:not([style^="width: 1px; height: 1px; position: absolute; left: -10000px; top: -"]), :root a[href^="https://zirdough.net/"], :root [class^="tile-picker__CitrusBannerContainer-sc-"], :root a[href^="https://go.xxxiijmp.com"], :root .ad-link:not(.adsbox), :root a[href^="https://go.xtbaffiliates.com/"], :root a[href^="https://go.xlviirdr.com"], :root div[class$="-adlabel"], :root a[href^="https://go.xlviiirdr.com"], :root a[href^="https://go.xlivrdr.com"], :root a[href^="https://ismlks.com/"], :root .flex a[href^="https://tt.culinar9sync.com/"], :root [href^="https://www.mypillow.com/"] > img, :root a[href^="https://go.xlirdr.com"], :root [data-css-class="dfp-inarticle"], :root a[href^="https://go.tmrjmp.com"], :root a[href^="https://go.markets.com/visit/?bta="], :root a[href^="https://billing.purevpn.com/aff.php"] > img, :root a[href^="https://go.hpyrdr.com/"], :root [data-lnguri^="https://s3.amazonaws.com"], :root a[href^="https://lijavaxa.com/"], :root a[href^="https://go.goaserv.com/"], :root a[href^="https://go.etoro.com/"] > img, :root a[href^="https://go.dmzjmp.com"], :root a[href^="https://www.bang.com/?aff="], :root #mgb-container > #mgb, :root a[href^="https://go.admjmp.com"], :root a[href^="https://get.surfshark.net/aff_c?"][href*="&aff_id="] > img, :root a[href^="https://datewhisper.life/"], :root a[href^="https://click.linksynergy.com/fs-bin/"] > img, :root a[href^="https://get-link.xyz/"], :root a[href^="https://www.mrskin.com/account/"], :root a[id][href="https://hamrocsit.com"][rel^="noopener noreferrer"], :root a[href^="https://www.adskeeper.com"], :root #vidcloud-player > #overlay-container, :root a[data-redirect^="https://paid.outbrain.com/network/redir?"], :root [href^="https://clicks.affstrack.com/"] > img, :root a[href^="https://engine.phn.doublepimp.com/"], :root a[href^="https://dl-protect.net/"], :root a[href*=".foxqck.com/"], :root a[href^="https://ctosrd.com/"], :root a[href^="https://clixtrac.com/"], :root a[href^="https://clicks.pipaffiliates.com/"], :root #ad_footer:not([style^="position: absolute; left: -5000px"]), :root app-advertisement, :root a[href^="https://getmatchedlocally.com/"], :root a[href^="https://clickins.slixa.com/"], :root a[href^="https://combodef.com/"], :root a[href^="https://click.hoolig.app/"], :root a[href^="https://track.totalav.com/"], :root a[href^="https://ctrdwm.com/"], :root img[src^="https://images.purevpnaffiliates.com"], :root a[href^="https://porntubemate.com/"], :root a[href^="https://clickadilla.com/"], :root a[href^="https://click.dtiserv2.com/"], :root a[href^="https://www.adxsrve.com/"], :root a[href^="https://click.Ggpickaff.com/"], :root a[href^="https://go.awdeliverynet.com/"], :root a[href^="https://go.xlvirdr.com"], :root a[href^="https://cam4com.go2cloud.org/"], :root a[onclick^="window.location.replace('https://random-affiliate.atimaze.com/"], :root a[href^="https://bongacams2.com/track?"], :root a[href^="https://t.ajrkm1.com/"], :root #main-content a[href^="https://hub.buzzaffiliates.com/"], :root a[href^="https://bongacams10.com/track?"], :root [href*="passtechusa.com"], :root a[href^="https://bngpt.com/"], :root a[href^="//hoodingluster.com/"], :root a[href^="https://black77854.com/"], :root a[href^="https://rixofa.com/"], :root a[href^="https://best-experience-cool.com/"], :root [data-taboola-options], :root a[href^="https://believessway.com/"], :root a[href^="https://Click.ggpickaff.com/"], :root a[href^="https://banners.livepartners.com/"], :root a[href^="http://revolvemockerycopper.com/"], :root a[href^="https://awptjmp.com/"], :root a[href^="https://join.sexworld3d.com/track/"], :root a[href^="https://track.cam4tracking.com/"], :root a[href^="https://aweptjmp.com/"], :root a[href^="https://ausoafab.net/"], :root #tabVideo > .rmedia, :root a[href^="https://aj1070.online/"], :root a[href^="https://ads.planetwin365affiliate.com/"], :root a[href^="https://ads.leovegas.com/"], :root a[href^="https://a.medfoodhome.com/"], :root .nya-slot[style], :root a[href^="https://a.bestcontentweb.top/"], :root a[href^="https://adultfriendfinder.com/go/"], :root a[href^="https://a.bestcontentoperation.top/"], :root a[href^="https://a2.adform.net/"], :root a[href^="https://a.candyai.love/"], :root .banner-img > .pbl, :root [data-m-ad-id], :root a[href^="https://a-ads.com/"], :root [data-testid^="section-AdRowBillboard"], :root .ad-placeholder:not(#filter_ads_by_classname):not(#detect_ad_empire):not(#detect):not(.adsbox), :root broadstreet-zone-container, :root a[href^="https://ak.psaltauw.net/"], :root a[href^="https://1winpb.com/"], :root div[id^="optidigital-adslot"], :root [href^="https://wsup.ai/"], :root a[href^="https://123-stream.org/"], :root a[href^="https://in.rabbtrk.com/"], :root a[href^="http://www.h4trck.com/"], :root [href^="https://a.acebet.com/api/click?"], :root #video_player ~ div[id] div[style^="position:fixed;inset:0px;z-index:"], :root a[href^="http://www.friendlyduck.com/AF_"], :root .btn-primary[onclick="showVerification()"], :root a[href^="http://partners.etoro.com/"], :root [href="https://chaturbate.jjgirls.com/"] > img, :root body div#notificationPopup.notificationPopupBlock, :root a[href^="http://cam4com.go2cloud.org/aff_c?"], :root a[href^="https://ads.betfair.com/redirect.aspx?"], :root #leader_ad:not(:empty), :root amp-ad-custom, :root [href^="http://referrer.website/"], :root a[href^="http://trk.globwo.online/"], :root .home a[href^="https://s.zline0.com/"], :root a[href^="https://prf.hn/click/"][href*="/creativeref:"] > img, :root a[href*="&maxads="], :root a[href^="https://1betandgonow.com/"], :root a[href^="http://www.adultempire.com/unlimited/promo?"][href*="&partner_id="], :root a-ad, :root a[href^="https://offhandpump.com/"], :root a[href^="http://stickingrepute.com/"], :root #slashboxes > .deals-rail, :root [href^="http://mypillow.com/"] > img, :root a[href^="http://bongacams.com/track?"], :root .fp-ui > a[href][target="_blank"][style^="position: absolute; inset: 0px;"], :root a[href^="//startgaming.net/tienda/" i], :root a[href^="https://a.medfoodsafety.com/"], :root a[href^="//go.eabids.com/"], :root a[href^=" https://www.friendlyduck.com/AF_"], :root [data-cl-spot-id], :root a[href*="/jump/next.php?r="], :root a[href^="https://chaturbate.com/in/?"], :root div[style^="z-index: 999999; background-image: url(\"data:image/gif;base64,"][style$="position: absolute;"], :root [href^="https://affiliate.fastcomet.com/"] > img, :root #banner728x90:not([style^="position: absolute; left: -5000px"]), :root div[id^="lazyad-"], :root a[href^="http://com-1.pro/"], :root [href^="https://www.profitablegatecpm.com/"], :root a[href*=".cfm?domain="][href*="&fp="], :root #vstr ~ #overlay, :root [id^="section-ad-banner"], :root a[href^="https://go.bushheel.com/"], :root a[href^="https://ctjdwm.com/"], :root body > div.mw[role="main"] > .mc, :root a[href^="https://camfapr.com/landing/click/"], :root div[data-ad-wrapper], :root .gnt_em_vp_c[data-g-s="vp_dk"], :root [href="//sexcams.plus/"], :root a[href*="/go.php?a_aid="], :root [id^="google_ads_iframe_"], :root [id^="ad_slider"], :root html#html[sti][vic][lang] > body#allbody, :root [href^="https://www.onclickperformance.com/"], :root a[href^="https://www.goldenfrog.com/vyprvpn?offer_id="][href*="&aff_id="], :root a[href^="https://wmctjd.com/"], :root a[href*="//jjgirls.com/sex/Chaturbate"], :root [id^="ad-wrap-"], :root a[href^="http://sarcasmadvisor.com/"], :root .ad-slot:not(.adsbox):not(.adsbygoogle), :root [href^="https://www.restoro.com/"], :root [href^="https://www.targetingpartner.com/"], :root .close-btn2[onclick="closeAd2()"], :root a[href^="https://join.virtuallust3d.com/"], :root .section-subheader > .section-hotel-prices-header, :root [href^="https://www.hostg.xyz/"] > img, :root a[href^="http://adultfriendfinder.com/go/"], :root a[href^="https://fastestvpn.com/lifetime-special-deal?a_aid="], :root a[href^="https://tour.mrskin.com/"], :root a[href^="https://s.zlink3.com/"], :root a[href^="http://sneakyadministration.com/"], :root .wrapper a[rel~="sponsored"][href^="https://"][href*=".com/"][href*="?key="], :root [href^="https://www.brighteonstore.com/products/"] img, :root citrus-ad-wrapper, :root a[href^="https://go.grinsbest.com/"], :root [href^="https://www.avantlink.com/click.php"] img, :root html.canvas > body.wp-singular + div[popover="manual"], :root #app a[href^="https://s.smartfloralab.com/"], :root a[href^="https://t.acam.link/"], :root a[href^="https://go.strpjmp.com/"], :root [href^="https://url.totaladblock.com/"], :root div[id^="ad-position-"], :root a[href^="https://www.toprevenuegate.com/"], :root a[href^="https://bc.game/"], :root a[href^="https://bngprm.com/"], :root [href^="https://shiftnetwork.infusionsoft.com/go/"] > img, :root a[href^="https://trk.softonixs.xyz/"], :root [href^="https://wct.link/click?"], :root [href^="//look.utndln.com/offer"], :root div[data-adunit], :root app-large-ad, :root [href^="https://turtlebids.irauctions.com/"] img, :root a[href^="https://iqbroker.com/"][href*="?aff="], :root .p-post-ad:not(html):not(body), :root #vplayer ~ img[id][onclick], :root [href^="https://rpwmct.com/"], :root a[href^="https://go.cmtaffiliates.com/"], :root [href^="https://mylead.global/stl/"] > img, :root [data-testid="adBanner-wrapper"], :root [href^="https://optimizedelite.com/"] > img, :root body > .main-wrapper > .main-content > .intro > #checkbox-window, :root [data-uri^="https://s3.amazonaws.com"], :root [href^="https://mypatriotsupply.com/"] > img, :root a[href^="https://go.rmishe.com/"], :root [href^="https://ilovemyfreedoms.com/landing-"], :root a[href^="https://go.xxxijmp.com"], :root [href^="https://istlnkcl.com/"], :root a[href^="https://go.nordvpn.net/aff"] > img, :root #tongkatlol ~ script[src^="/shrinke/js/"] ~ .main-content-box + .content-box > div[id][style^="position: fixed; display: block; width: 100%;"], :root .\[\&_\.gdprAdTransparencyCogWheelButton\]\:\!pjra-z-\[5\], :root [href^="http://clicks.totemcash.com/"], :root a[href^="https://ad.zanox.com/ppc/"] > img, :root [class~="mailpoet_form_popup_overlay"], :root a[href^="https://www.brazzersnetwork.com/landing/"], :root a[href^="https://explore-site.com/"], :root .AdBody:not(body), :root [href^="https://glersakr.com/"], :root a[href^="https://tm-offers.gamingadult.com/"], :root [href^="https://charmingdatings.life/"], :root [data-id^="div-gpt-ad"], :root a[href^="https://tracker.loropartners.com/"], :root [href^="https://awbbjmp.com/"], :root .post-template-default a[href^="https://www.ourdreamersai13.com/"], :root [href^="http://www.mypillow.com/"] > img, :root a[href^="https://join.virtualtaboo.com/track/"], :root [id^="ad_sky"], :root [name^="google_ads_iframe"], :root [href^="https://go.xlrdr.com"], :root [href*="uselnk.com/"], :root a[href^="https://s.cant3am.com/"], :root .nav-item[href^="https://candyai.gg/"], :root [data-testid^="taboola-"], :root #teaser3[style^="width: 100%;height:0;text-align: center;display: scroll;position:fixed;"], :root a[href*=".adglare.net/"], :root a[href^="https://track.1234sd123.com/"], :root zeus-ad, :root [data-testid="prism-ad-wrapper"], :root [href^="https://antiagingbed.com/discount/"] > img, :root a[href*=".adsrv.eacdn.com/"], :root #teaser1[style^="width:autopx;"], :root [href^="https://www.cloudways.com/en/?id"], :root #modal[doskip][prclck], :root a[href^="https://helmethomicidal.com/"], :root iframe.lazyloaded[data-src^="https://rcm-fe.amazon-adsystem.com/"], :root [data-shutterstock-state], :root sellwild-widget, :root a[href^="https://bodelen.com/"], :root a[href*=".g2afse.com/"], :root a[href^="https://go.hpyjmp.com"], :root iframe[scrolling="no"][sandbox*="allow-popups allow-modals"][style^="width: 100%; height: 100%; border: none;"], :root [href^="https://mystore.com/"] > img, :root html[lang] > body.startnew > div#sections > section#section_uname, :root span[data-ez-ph-id], :root [href^="https://track.aftrk1.com/"], :root html[lang] > body:not([style]) > div.captchaBody, :root #adheader:not([style^="position: absolute; left: -5000px"]), :root div[id^="adngin-"], :root [data-rc-widget], :root a[href^="https://stellarcashflow.net/trck/"], :root [data-mobile-ad-id], :root [href^="https://join.playboyplus.com/track/"], :root html > #bw-cf-root, :root [href^="https://go.smljmp.com/"], :root a[href^="https://gamingadlt.com/?offer="], :root a[href^="https://go.bbrdbr.com"], :root a[href^="https://fc.lc/ref/"], :root body.user-clicked[style="cursor: auto;"] > #root > .app-container, :root a[href^="https://pb-imc.com/"], :root a[href^="https://www8.smartadserver.com/"], :root topadblock, :root a[href^="//s.zlinkd.com/"], :root a[href^="https://adclick.g.doubleclick.net/"], :root [data-freestar-ad][id], :root body > .cf-page-wrap, :root [data-dynamic-ads], :root [data-desktop-ad-id], :root body > #rcOverlay > #rcCard, :root [data-d-ad-id], :root [href^="https://track.wg-aff.com/click"], :root a[href^="https://go.rmhfrtnd.com"], :root [data-asg-ins], :root [data-block-type="ad"], :root [onclick*="content.ad/"], :root [href^="https://go.rdrjmp.com/"], :root a[href^="https://snowdayonline.xyz/"], :root a[href^="https://join.dreamsexworld.com/"], :root a[href^="http://join.brokestraightboys.com/track/"], :root div[id^="div-ads-"], :root [href^="https://rapidgator.net/article/premium/ref/"], :root a[href^="https://track.aftrk3.com/"], :root [href^="https://join3.bannedsextapes.com"], :root [href^="https://join.girlsoutwest.com/"], :root html > body.hold-transition.theme-primary.bg-img[style^="background-image"][style*="wallpaperaccess.com"][style*="background-repeat"][style*="background-size"], :root AMP-AD, :root [data-ad-cls], :root .ad-box:not(#ad-banner):not(:empty), :root body > .wrapper > .card-box > #step-1, :root [data-ez-name], :root a[style="width:100%;height:100%;z-index:10000000000000000;position:absolute;top:0;left:0;"], :root .ob_container .item-container-obpd, :root #ads_top:not(a), :root a[href^="https://go.mnaspm.com/"], :root a[href^="https://service.bv-aff-trx.com/"], :root .ad_slot:not(.text-ad), :root #st-ami + div[id][class*=" "], :root a[href^="https://6-partner.com/"], :root [class^="s2nPlayer"], :root a[href^="https://traffdaq.com/"], :root [data-testid="ad_testID"], :root [href^="https://ad.admitad.com/"], :root [href^="https://mypillow.com/"] > img, :root [data-testid="commercial-label-taboola"], :root a[href^="http://tc.tradetracker.net/"] > img, :root [class^="amp-ad-"], :root .ad_unit:not(.text-ad, .adsbox), :root [href="https://clickaine.com"], :root #playerOverlay[style="position:absolute; z-index:3"], :root a[href^="https://www.liquidfire.mobi/"], :root .grid > .container > #aside-promotion, :root DFP-AD, :root #hero + div.marquee-wrap + section#games + section#features + #download, :root #ads-banner:not([style^="position: absolute; left: -5000px"]), :root AD-SLOT, :root a[href^="https://www.googleadservices.com/pagead/aclk?"] > img, :root body > .security-container[style="opacity: 1; transform: translateY(0px);"], :root a[href^="https://a.bestcontentfood.top/"], :root #kt_player > a[target="_blank"], :root [href^="https://zone.gotrackier.com/"], :root .ad-area:not(.text-ad), :root a[href^="https://ab.advertiserurl.com/aff/"], :root #adSpecial:not(:empty), :root a[data-oburl^="https://paid.outbrain.com/network/redir?"], :root .sidebar-ad:not(.adsbygoogle), :root a[href^="https://s.zlinkn.com/"], :root a[href^="https://go.xxxvjmp.com/"], :root .ads_container:not(.text-ad), :root [class^="adDisplay-module"], :root a[href^="https://t.ajrkm3.com/"], :root in-page-message[doskip], :root [href^="https://aads.com/campaigns/"], :root a[href^="https://juicyads.in/"], :root #ad_728:not([style^="position: absolute; left: -5000px"]), :root div[id^="apn_native_ad_slot_"], :root .adhesion:not(body), :root body > div.captcha-container > div.captcha-card, :root ad-shield-ads, :root a[href^="https://hot-growngames.life/"], :root .ad_box:not(.text-ad), :root [href^="https://wap4dollar.com/ad/nonadult/serve.php"], :root [href="https://jdrucker.com/gold"] > img, :root .fp-player > div[style="position: absolute; inset: 0px; overflow: hidden; z-index: 160; background: transparent; display: block;"], :root .ad-wrap:not(#google_ads_iframe_checktag), :root a[href^="https://www.friendlyduck.com/AF_"], :root html[lang="tr"] #aa-wp + .fixed-footer .footer-ad-container, :root [href^="https://ad1.adfarm1.adition.com/"], :root #teaser3[style^="width:autopx;"], :root a[href^="https://gml-grp.com/"], :root a[href^="https://activate-game.com/"], :root .ob_dual_right > .ob_ads_header ~ .odb_div, :root a[href^="https://wittered-mainging.com/"], :root div[id][style^="position: fixed; inset: 0px; z-index: 2147483647; background: black"][style*="opacity: 0.01"], :root #teaser3[style="width: 100%;text-align: center;display: scroll;position:fixed;bottom: 0;margin: 0 auto;z-index: 103;"], :root html[lang="tr"] > body.has-footer-ad.has-pageskin-desktop a.pageskin-click-left, :root [data-revive-zoneid], :root a[href^="https://go.skinstrip.net"][href*="?campaignId="], :root figure.movie-detail-banner div[style="position: absolute; top: 0px; left: 0px; width: 100%; height: 100%; z-index: 999; cursor: pointer;"], :root #teaser2[style^="width:autopx;"], :root a[href^="https://losingoldfry.com/"], :root #player div[style$="cursor: pointer; position: absolute; width: 100%; height: 100%; padding: 1rem; z-index: 2147483647;"], :root div[style="position: fixed; inset: 0px; z-index: 2147483647; pointer-events: auto;"], :root .scroll-fixable.rail-right > .deals-rail, :root div[id^="adrotate_widgets-"], :root .Ad-Container:not(.adsbygoogle) { display: none !important; }</style></head>
+<body>
+<header class="hero">
+  <div class="wrap hero-inner">
+    <div class="kicker"><span>✦</span> Projeto Integrador · Requisitos de Software</div>
+    <h1>Do Requisito <br>ao Modelo</h1>
+    <p class="subtitle">Especificação, modelagem e validação de requisitos de software</p>
+    <p class="subtitle">Um percurso colaborativo para investigar problemas, compreender necessidades, construir modelos e avaliar criticamente a qualidade dos requisitos.</p>
+    <div class="hero-meta">
+      <span class="pill">👥 Equipes de 4 a 5 estudantes</span>
+      <span class="pill"> Projeto em etapas</span>
+	<span class="pill"> Valor: Peso 3,0 (30%)</span>
+    </div>
+    <div class="ribbon"><span class="bow">🎀</span><span>Investigar · Especificar · Modelar · Validar</span></div>
+  </div>
+</header>
+<main class="wrap">
+<div class="layout">
+<nav aria-label="Índice do projeto">
+  <h2>📍 Navegue pelo projeto</h2>
+  <ol>
+    <li><a href="https://moodle.utfpr.edu.br/pluginfile.php/3941326/mod_resource/content/1/Projeto_Do_Requisito_ao_Modelo.html#apresentacao">Apresentação</a></li>
+    <li><a href="https://moodle.utfpr.edu.br/pluginfile.php/3941326/mod_resource/content/1/Projeto_Do_Requisito_ao_Modelo.html#objetivos">Objetivos</a></li>
+    <li><a href="https://moodle.utfpr.edu.br/pluginfile.php/3941326/mod_resource/content/1/Projeto_Do_Requisito_ao_Modelo.html#organizacao">Organização da equipe</a></li>
+    <li><a href="https://moodle.utfpr.edu.br/pluginfile.php/3941326/mod_resource/content/1/Projeto_Do_Requisito_ao_Modelo.html#tema">Escolha e aprovação do tema</a></li>
+    <li><a href="https://moodle.utfpr.edu.br/pluginfile.php/3941326/mod_resource/content/1/Projeto_Do_Requisito_ao_Modelo.html#etapas">Etapas detalhadas</a></li>
+    <li><a href="https://moodle.utfpr.edu.br/pluginfile.php/3941326/mod_resource/content/1/Projeto_Do_Requisito_ao_Modelo.html#entregaveis">Entregáveis</a></li>
+    <li><a href="https://moodle.utfpr.edu.br/pluginfile.php/3941326/mod_resource/content/1/Projeto_Do_Requisito_ao_Modelo.html#validacao">Auditoria e validação</a></li>
+    <li><a href="https://moodle.utfpr.edu.br/pluginfile.php/3941326/mod_resource/content/1/Projeto_Do_Requisito_ao_Modelo.html#cronograma">Cronograma</a></li>
+    <li><a href="https://moodle.utfpr.edu.br/pluginfile.php/3941326/mod_resource/content/1/Projeto_Do_Requisito_ao_Modelo.html#apresentacao-final">Apresentação final</a></li>
+    <li><a href="https://moodle.utfpr.edu.br/pluginfile.php/3941326/mod_resource/content/1/Projeto_Do_Requisito_ao_Modelo.html#avaliacao">Avaliação</a></li>
+    <li><a href="https://moodle.utfpr.edu.br/pluginfile.php/3941326/mod_resource/content/1/Projeto_Do_Requisito_ao_Modelo.html#ia">Uso responsável de IA</a></li>
+    <li><a href="https://moodle.utfpr.edu.br/pluginfile.php/3941326/mod_resource/content/1/Projeto_Do_Requisito_ao_Modelo.html#checklist">Checklist final</a></li>
+  </ol>
+</nav>
+<div class="content">
+<section id="apresentacao">
+  <p class="eyebrow">01 · Ponto de partida</p>
+  <h2>Apresentação do projeto</h2>
+  <p class="lead">Projetar software não começa pela programação. Começa pela compreensão do problema que precisa ser resolvido, das pessoas envolvidas e das necessidades que a solução deverá atender.</p>
+  <p>Neste projeto, cada equipe irá escolher um problema de um contexto realista, investigar as necessidades relacionadas a ele e elaborar uma especificação de requisitos para um sistema de software. A partir dessa especificação, construirá modelos que representem o comportamento esperado do sistema e realizará uma análise crítica para identificar falhas, inconsistências e oportunidades de melhoria.</p>
+  <p>O trabalho será desenvolvido em etapas. Cada etapa produzirá evidências que serão utilizadas na etapa seguinte. Por isso, não basta entregar um documento final: é importante demonstrar como a equipe chegou às decisões, quais dúvidas precisou resolver, quais problemas encontrou e como aprimorou os artefatos.</p>
+  <div class="callout"><strong>Importante:</strong> o foco do projeto é a Engenharia de Requisitos. <strong>Não é necessário programar ou implementar o sistema.</strong> O produto final será uma especificação documentada, modelos coerentes e um registro fundamentado da verificação e validação realizadas.</div>
+  <h3>O desafio central</h3>
+  <p>Ao final, a equipe deverá demonstrar que consegue responder: <em>o sistema proposto corresponde ao problema identificado? Os requisitos estão claros e verificáveis? Os modelos representam adequadamente o que foi especificado? Que evidências sustentam essas conclusões?</em></p>
+</section>
+
+<section id="objetivos">
+  <p class="eyebrow">02 · Aprendizagem</p>
+  <h2>Objetivo geral e objetivos específicos</h2>
+  <h3>Objetivo geral</h3>
+  <p>Aplicar conceitos, técnicas e práticas de Engenharia de Requisitos para investigar um problema, identificar e especificar necessidades, modelar o comportamento de um sistema e verificar e validar a qualidade e a coerência dos artefatos produzidos.</p>
+  <h3>Ao realizar o projeto, cada estudante deverá ser capaz de:</h3>
+  <ol>
+    <li>Descrever um problema e delimitar o escopo de uma solução computacional.</li>
+    <li>Identificar pessoas, grupos e sistemas interessados ou afetados pela solução.</li>
+    <li>Planejar e aplicar técnicas de elicitação adequadas ao contexto, registrando informações, dúvidas e hipóteses.</li>
+    <li>Especificar e classificar requisitos funcionais, requisitos não funcionais e regras de negócio.</li>
+    <li>Priorizar requisitos e justificar decisões, inclusive quando houver necessidades conflitantes.</li>
+    <li>Construir modelos UML coerentes com os requisitos documentados.</li>
+    <li>Relacionar necessidades, requisitos e modelos por meio de rastreabilidade.</li>
+    <li>Verificar a qualidade da especificação, identificar problemas e documentar correções.</li>
+    <li>Validar se os requisitos representam as necessidades identificadas e reconhecer limitações da análise.</li>
+    <li>Comunicar decisões técnicas e demonstrar individualmente o domínio dos conceitos trabalhados.</li>
+  </ol>
+</section>
+
+<section id="organizacao">
+  <p class="eyebrow">03 · Trabalho colaborativo</p>
+  <h2>Organização das equipes</h2>
+  <p>O projeto será realizado em equipes de <strong>4 a 5 estudantes</strong>. A equipe será responsável pelo planejamento, pela distribuição das atividades, pela integração dos artefatos e pela qualidade do resultado final. Todos os integrantes devem compreender o conjunto do trabalho, mesmo quando assumirem responsabilidades específicas.</p>
+  <h3>Distribuição sugerida de responsabilidades</h3>
+  <p>As responsabilidades abaixo são sugestões para organizar o trabalho, não cargos isolados. Em uma equipe pequena, uma pessoa pode assumir mais de uma responsabilidade, e as tarefas devem ser compartilhadas e revisadas.</p>
+  <div class="grid">
+    <div class="card"><div class="symbol">🧭</div><h3>Coordenação e acompanhamento</h3><p>Organiza prazos, registra decisões, acompanha tarefas pendentes e verifica se todos participam.</p></div>
+    <div class="card"><div class="symbol">🔎</div><h3>Investigação e elicitação</h3><p>Ajuda a planejar a coleta de informações, identificar envolvidos e organizar necessidades, dúvidas e hipóteses.</p></div>
+    <div class="card"><div class="symbol">📝</div><h3>Especificação e qualidade</h3><p>Cuida da consistência da documentação, dos identificadores, da classificação e dos critérios de aceitação.</p></div>
+    <div class="card"><div class="symbol">🧩</div><h3>Modelagem e rastreabilidade</h3><p>Coordena a construção dos modelos e verifica as relações entre requisitos e elementos representados.</p></div>
+    <div class="card"><div class="symbol">🛡️</div><h3>Revisão e validação</h3><p>Organiza a auditoria, registra defeitos, acompanha correções e reúne evidências da revisão.</p></div>
+  </div>
+  <div class="callout mint"><strong>Responsabilidade compartilhada:</strong> a divisão de tarefas não significa que apenas uma pessoa será responsável por determinado conteúdo. Cada integrante deve revisar os artefatos, participar das decisões e estar preparado para explicar qualquer parte do projeto.</div>
+  <h3>Registro de participação</h3>
+  <p>A equipe deve manter um registro simples de reuniões, decisões, tarefas e contribuições. Esse histórico poderá apoiar a avaliação individual e ajudar a resolver dificuldades de organização durante o projeto.</p>
+</section>
+
+<section id="tema">
+  <p class="eyebrow">04 · Primeira atividade obrigatória</p>
+  <h2>Escolha e aprovação do tema pelo Moodle</h2>
+  <div class="callout pink"><strong>Antes de começar a desenvolver os requisitos, a equipe precisa ter o tema aprovado pela professora.</strong> A proposta deve ser publicada no <strong>fórum de discussão da disciplina no Moodle</strong>. Não basta conversar informalmente ou apenas mencionar o tema em sala: o registro no fórum é o procedimento oficial para solicitar a aprovação.</div>
+  <h3>Como escolher um tema adequado?</h3>
+  <p>A equipe deverá identificar um problema que possa ser analisado com os conhecimentos da disciplina e para o qual seja possível propor uma solução de software. O tema precisa ter escopo viável para o período do projeto, permitir a identificação de diferentes necessidades e oferecer material suficiente para especificar requisitos e construir modelos.</p>
+  <p>São possibilidades, entre outras: organização de atendimentos, gestão de empréstimos, reservas de espaços ou equipamentos, acompanhamento de solicitações, controle de entregas, serviços acadêmicos, mobilidade, bibliotecas, pequenos negócios ou serviços comunitários. Esses exemplos servem apenas para inspirar; a equipe deve definir seu próprio recorte.</p>
+  <h3>Passo a passo para solicitar aprovação</h3>
+  <div class="step"><div class="stepno">1</div><div><h3>Conversem sobre o problema</h3><p>Identifiquem uma situação que mereça ser melhorada. Evitem começar apenas com uma lista de funcionalidades ou com o nome de um aplicativo. Primeiro expliquem o problema, quem é afetado e por que ele importa.</p></div></div>
+  <div class="step"><div class="stepno">2</div><div><h3>Definam o contexto e os envolvidos</h3><p>Indiquem onde o problema acontece, quem vivencia a situação, quem poderá utilizar a solução e quem poderá ser afetado por suas decisões.</p></div></div>
+  <div class="step"><div class="stepno">3</div><div><h3>Delimitem uma proposta inicial</h3><p>Descrevam o que o sistema pretende apoiar e o que ficará fora do escopo inicial. Não é necessário conhecer todos os requisitos neste momento: o propósito é demonstrar que o tema pode ser investigado e desenvolvido.</p></div></div>
+  <div class="step"><div class="stepno">4</div><div><h3>Publiquem a proposta no fórum do Moodle</h3><p>Uma pessoa da equipe deverá criar a publicação em nome do grupo, informando os integrantes e preenchendo os itens solicitados abaixo. Todos devem conferir se a publicação está completa.</p></div></div>
+  <div class="step"><div class="stepno">5</div><div><h3>Aguardem o parecer da professora</h3><p>A professora poderá aprovar a proposta, solicitar ajustes ou pedir que a equipe delimite melhor o problema. Se houver solicitações de alteração, a equipe deverá atualizar a proposta no fórum e aguardar a confirmação antes de prosseguir com o desenvolvimento formal.</p></div></div>
+  <h3>O que publicar no fórum?</h3>
+  <ol>
+    <li><strong>Identificação da equipe:</strong> nome ou número da equipe e nomes completos dos integrantes.</li>
+    <li><strong>Título provisório:</strong> um nome claro para o projeto.</li>
+      </ol>
+  <div class="example">
+    <strong>Exemplo ilustrativo de proposta adequada</strong>
+    <p><strong>Título:</strong> Sistema de reserva de equipamentos de laboratório.</p>
+  </div>
+  <h3>Como saber se o tema está pronto para aprovação?</h3>
+  <ul class="checklist">
+    <li>O tema parece viável para o tempo disponível.</li>
+    <li>A proposta foi publicada no fórum de discussão do Moodle.</li>
+   <li>Validação da Professora</li>
+  </ul>
+ 
+</section>
+
+<section id="etapas">
+  <p class="eyebrow">05 · Desenvolvimento</p>
+  <h2>Etapas detalhadas do projeto</h2>
+  <p>Após a aprovação do tema, a equipe deverá seguir as etapas a seguir. Elas estão organizadas em uma sequência didática, mas algumas decisões poderão exigir revisões de etapas anteriores.</p>
+  <div class="step"><div class="stepno">1</div><div><h3>Compreender o problema e delimitar o escopo</h3>
+    <p><strong>O que fazer:</strong> aprofundar o contexto apresentado na proposta, descrever a situação atual, identificar dificuldades, estabelecer o objetivo do sistema e delimitar o que será e o que não será tratado.</p>
+    <p><strong>Perguntas orientadoras:</strong> qual problema precisa ser resolvido? Como ele é tratado atualmente? Quem é afetado? Quais são as limitações da situação atual? O que a solução pretende melhorar? O que não faz parte desta versão do projeto?</p>
+    <p><strong>O que registrar:</strong> contexto, problema, objetivo, justificativa, escopo, limites e hipóteses iniciais.</p>
+    <p><strong>Resultado esperado:</strong> uma descrição compreensível do problema e do propósito da solução, sem confundir o problema com uma lista prematura de funcionalidades.</p>
+  </div></div>
+  <div class="step"><div class="stepno">2</div><div><h3>Identificar os envolvidos e planejar a elicitação</h3>
+    <p><strong>O que fazer:</strong> identificar pessoas, grupos, organizações e sistemas que utilizam, fornecem informações, administram ou são afetados pela solução. Selecionar técnicas adequadas para levantar suas necessidades.</p>
+    <p><strong>Técnicas possíveis:</strong> entrevista, questionário, observação de atividades, análise de documentos, oficina de ideias ou análise de um cenário contextualizado. A equipe deve selecionar técnicas coerentes com o acesso que possui e com o tipo de informação de que precisa.</p>
+    <p><strong>O que registrar:</strong> quem são os envolvidos, quais informações precisam ser obtidas, qual técnica será utilizada, quais perguntas serão feitas e quais limitações existem.</p>
+    <p><strong>Se não houver acesso a usuários reais:</strong> a equipe poderá trabalhar com um cenário fictício ou informações documentais, desde que declare essa condição, separe fatos de hipóteses e registre quais aspectos precisariam ser confirmados em uma situação real.</p>
+    <p><strong>Resultado esperado:</strong> um registro organizado do processo de elicitação e das necessidades identificadas. Não inventem entrevistas ou respostas que não aconteceram.</p>
+  </div></div>
+  <div class="step"><div class="stepno">3</div><div><h3>Organizar e analisar as necessidades</h3>
+    <p><strong>O que fazer:</strong> agrupar informações relacionadas, diferenciar necessidades de soluções específicas, identificar dúvidas, contradições, restrições e possíveis conflitos entre envolvidos.</p>
+    <p><strong>Perguntas orientadoras:</strong> duas pessoas esperam comportamentos diferentes? Alguma necessidade está vaga? Há informações ausentes? Uma regra limita outra funcionalidade? Alguma solicitação está fora do escopo?</p>
+    <p><strong>O que registrar:</strong> lista de necessidades, questões pendentes, hipóteses, conflitos identificados e decisões de análise.</p>
+    <p><strong>Resultado esperado:</strong> uma base de necessidades compreendida e organizada, pronta para ser transformada em requisitos. Quando não houver informação suficiente, registrem a dúvida em vez de escondê-la.</p>
+  </div></div>
+  <div class="step"><div class="stepno">4</div><div><h3>Especificar e classificar os requisitos</h3>
+    <p><strong>O que fazer:</strong> transformar necessidades analisadas em declarações claras sobre o comportamento e as qualidades esperadas do sistema. Identificar cada requisito e manter sua origem registrada.</p>
+    <p><strong>Requisitos funcionais (RF):</strong> descrevem serviços, ações ou comportamentos que o sistema deve oferecer.</p>
+    <p><strong>Requisitos não funcionais (RNF):</strong> expressam qualidades, restrições ou condições, como segurança, desempenho, acessibilidade, disponibilidade ou usabilidade. Sempre que possível, devem possuir critérios mensuráveis ou verificáveis.</p>
+    <p><strong>Regras de negócio:</strong> expressam políticas, restrições ou condições do domínio que orientam o processo, independentemente de como o software será implementado.</p>
+    <p><strong>O que registrar:</strong> identificador único, descrição, tipo, origem, justificativa ou prioridade quando aplicável, dependências e critério de aceitação ou verificação.</p>
+    <p><strong>Resultado esperado:</strong> uma especificação consistente, na qual seja possível compreender o que cada requisito significa e como sua realização poderá ser avaliada.</p>
+    <div class="example"><strong>Exemplo de escrita inadequada</strong><p>“O sistema deve ser rápido e fácil de usar.”</p><strong>Por que precisa melhorar?</strong><p>Os termos “rápido” e “fácil” são subjetivos e não definem condições para avaliar o resultado.</p><strong>Exemplo mais verificável</strong><p>“Em condições normais de operação, o sistema deverá apresentar os resultados da consulta em até dois segundos para 95% das solicitações, considerando a carga de referência definida para o projeto.”</p><p class="small">O valor é ilustrativo. Em um projeto real, a equipe deve justificar o limite escolhido e as condições de medição.</p></div>
+  </div></div>
+  <div class="step"><div class="stepno">5</div><div><h3>Priorizar e tratar conflitos</h3>
+    <p><strong>O que fazer:</strong> estabelecer uma ordem de importância para os requisitos e analisar situações em que necessidades, restrições ou expectativas competem entre si. A equipe pode utilizar uma técnica simples de priorização, desde que explique os critérios adotados.</p>
+    <p><strong>Perguntas orientadoras:</strong> quais requisitos são essenciais para o objetivo do sistema? Quais podem ser adiados? Há dependências entre requisitos? Uma decisão beneficia um grupo e prejudica outro? Quais critérios justificam a prioridade escolhida?</p>
+    <p><strong>O que registrar:</strong> prioridades, critérios de decisão, conflitos identificados, alternativas consideradas e justificativas para a solução adotada ou para a necessidade ainda não resolvida.</p>
+    <p><strong>Resultado esperado:</strong> decisões explícitas e justificadas, sem tratar preferências da equipe como se fossem necessidades confirmadas de todos os envolvidos.</p>
+  </div></div>
+  <div class="step"><div class="stepno">6</div><div><h3>Construir os modelos do sistema</h3>
+    <p><strong>O que fazer:</strong> representar graficamente e descrever os comportamentos relevantes do sistema, utilizando a notação UML estudada na disciplina. O diagrama deve ser consequência da análise, e não um desenho feito isoladamente.</p>
+    <p><strong>Entrega mínima sugerida:</strong> diagrama de casos de uso, acompanhado de descrições textuais de pelo menos dois casos de uso relevantes. A professora poderá ajustar essa exigência conforme os conteúdos efetivamente trabalhados em aula.</p>
+    <p><strong>Nas descrições textuais:</strong> apresentar nome, objetivo, ator ou atores, condições iniciais quando pertinentes, fluxo principal, fluxos alternativos ou de exceção e resultado esperado.</p>
+    <p><strong>O que conferir:</strong> os atores representam papéis externos ao sistema? Os casos de uso representam objetivos relevantes? As relações UML estão corretas? O diagrama respeita os limites do sistema? Cada comportamento representado tem respaldo nos requisitos?</p>
+    <p><strong>Resultado esperado:</strong> modelos legíveis e coerentes com a especificação, acompanhados das descrições necessárias para compreender os comportamentos modelados.</p>
+  </div></div>
+  <div class="step"><div class="stepno">7</div><div><h3>Estabelecer a rastreabilidade</h3>
+    <p><strong>O que fazer:</strong> relacionar as necessidades identificadas aos requisitos correspondentes e relacionar os requisitos aos modelos ou casos de uso que os representam, quando aplicável.</p>
+    <p><strong>O que registrar:</strong> uma matriz simples com identificadores, origem ou necessidade associada, requisito, referência ao modelo e situação da revisão.</p>
+    <p><strong>Perguntas orientadoras:</strong> sabemos de onde veio este requisito? Existe algum requisito sem origem conhecida? Há necessidades importantes que não foram atendidas? Há elementos no modelo sem requisito ou justificativa correspondente?</p>
+    <p><strong>Resultado esperado:</strong> ser possível acompanhar as relações entre problema, necessidades, requisitos e modelos, identificando lacunas e elementos sem justificativa.</p>
+  </div></div>
+  <div class="step"><div class="stepno">8</div><div><h3>Verificar, validar e revisar os artefatos</h3>
+    <p><strong>O que fazer:</strong> realizar uma auditoria sistemática dos requisitos e modelos. Verificar a qualidade da especificação, avaliar sua correspondência com as necessidades levantadas e registrar as alterações necessárias.</p>
+    <p><strong>O que procurar:</strong> ambiguidades, incompletudes, inconsistências, duplicidades, requisitos não verificáveis, conflitos não resolvidos, falhas de rastreabilidade e divergências entre requisitos e modelos.</p>
+    <p><strong>Como proceder:</strong> definir critérios de revisão, examinar cada artefato, registrar os problemas com identificadores, indicar a evidência e a consequência, propor correções e documentar o resultado da revisão.</p>
+    <p><strong>Revisão por pares:</strong> quando possível, outra equipe examinará parte dos artefatos e fornecerá observações fundamentadas. A equipe autora deverá analisar cada apontamento e registrar se o aceita, rejeita ou precisa investigá-lo, sempre com justificativa.</p>
+    <p><strong>Resultado esperado:</strong> relatório de verificação e validação com evidências reais, decisões registradas e versão revisada dos artefatos. Não basta afirmar que “tudo foi validado”.</p>
+  </div></div>
+  <div class="step"><div class="stepno">9</div><div><h3>Consolidar e apresentar o projeto</h3>
+    <p><strong>O que fazer:</strong> revisar o documento completo, padronizar identificadores e termos, verificar a correspondência entre as partes e preparar uma apresentação que destaque decisões e aprendizados.</p>
+    <p><strong>Resultado esperado:</strong> pacote final organizado, sem contradições entre as seções, com os artefatos identificados e a equipe preparada para explicar o processo realizado.</p>
+  </div></div>
+</section>
+
+<section id="entregaveis">
+  <p class="eyebrow">06 · Produtos do trabalho</p>
+  <h2>O que deverá ser entregue?</h2>
+  <p>A entrega final será organizada em um único documento principal em PDF, acompanhado dos modelos em formato legível. A equipe deve manter versões de trabalho durante o desenvolvimento, mas entregar uma versão final consolidada.</p>
+  <h3>Estrutura recomendada do documento</h3>
+  <ol>
+    <li><strong>Identificação:</strong> título, integrantes, disciplina e data.</li>
+    <li><strong>Contextualização do problema:</strong> cenário, problema, justificativa, objetivo e escopo.</li>
+    <li><strong>Envolvidos e elicitação:</strong> interessados, técnica utilizada, registro das informações, dúvidas e limitações.</li>
+    <li><strong>Análise das necessidades:</strong> necessidades identificadas, hipóteses, restrições e conflitos.</li>
+    <li><strong>Especificação dos requisitos:</strong> RF, RNF, regras de negócio, identificadores, prioridades e critérios de aceitação ou verificação.</li>
+    <li><strong>Modelagem:</strong> diagrama de casos de uso e descrições textuais dos casos selecionados.</li>
+    <li><strong>Rastreabilidade:</strong> matriz de relações entre necessidades, requisitos e modelos.</li>
+    <li><strong>Verificação e validação:</strong> critérios, defeitos encontrados, evidências, decisões e correções.</li>
+    <li><strong>Considerações finais:</strong> síntese dos resultados, limitações e aprendizados.</li>
+    <li><strong>Referências:</strong> fontes efetivamente consultadas, quando houver.</li>
+    <li><strong>Apêndices ou anexos, se necessários:</strong> instrumentos de elicitação, registros de revisão e outros materiais de apoio.</li>
+  </ol>
+  <div class="callout blue"><strong>Organização importa:</strong> o documento deve ser compreensível para alguém que não participou das reuniões da equipe. Usem títulos, tabelas, identificadores consistentes, diagramas legíveis e linguagem objetiva. Evitem inserir imagens de diagramas tão pequenas que não possam ser lidas.</div>
+  <h3>Convenção simples para identificar os artefatos</h3>
+  <p>Utilizem códigos consistentes ao longo do documento, por exemplo:</p>
+  <p><span class="tag">RF01</span><span class="tag">RNF01</span><span class="tag">RN01</span><span class="tag">UC01</span><span class="tag">DEF01</span></p>
+  <p class="small">RF = requisito funcional; RNF = requisito não funcional; RN = regra de negócio; UC = caso de uso; DEF = defeito identificado na auditoria. A equipe pode adotar outra convenção, desde que a explique e a utilize de maneira uniforme.</p>
+</section>
+
+<section id="validacao">
+  <p class="eyebrow">07 · Qualidade dos artefatos</p>
+  <h2>Como realizar a auditoria de requisitos</h2>
+  <p>A auditoria é uma parte central do projeto. O objetivo é avaliar os artefatos com critérios explícitos, e não apenas fazer uma leitura rápida ou declarar que os requisitos estão corretos.</p>
+  <h3>Distinção importante: verificação e validação</h3>
+  <div class="grid">
+    <div class="card"><div class="symbol">🔍</div><h3>Verificação</h3><p>Examina se os requisitos e modelos foram elaborados de acordo com critérios de qualidade e convenções definidos. Pergunta orientadora: <em>o artefato está especificado de maneira adequada?</em></p></div>
+    <div class="card"><div class="symbol">🤝</div><h3>Validação</h3><p>Examina se os requisitos representam as necessidades e os objetivos dos envolvidos. Pergunta orientadora: <em>estamos especificando a solução adequada para o problema?</em></p></div>
+  </div>
+  <h3>Critérios mínimos para a revisão</h3>
+  <table>
+    <thead><tr><th>Critério</th><th>O que verificar</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Clareza e ausência de ambiguidade</strong></td><td>O requisito admite interpretações diferentes? Termos vagos foram definidos?</td></tr>
+      <tr><td><strong>Completude</strong></td><td>Há informação suficiente para entender o comportamento ou a qualidade esperada? Existem condições relevantes omitidas?</td></tr>
+      <tr><td><strong>Consistência</strong></td><td>O requisito contradiz outro requisito, regra de negócio ou decisão registrada?</td></tr>
+      <tr><td><strong>Verificabilidade</strong></td><td>É possível definir como determinar se o requisito foi atendido?</td></tr>
+      <tr><td><strong>Rastreabilidade</strong></td><td>É possível identificar a origem e os artefatos relacionados ao requisito?</td></tr>
+      <tr><td><strong>Correção dos modelos</strong></td><td>A notação está correta? Os modelos correspondem aos requisitos e respeitam o escopo?</td></tr>
+      <tr><td><strong>Adequação às necessidades</strong></td><td>Os requisitos atendem aos objetivos identificados? Existem necessidades importantes sem resposta?</td></tr>
+    </tbody>
+  </table>
+  <h3>Como registrar cada defeito encontrado</h3>
+  <p>Para cada problema, a equipe deverá registrar, no mínimo:</p>
+  <ol>
+    <li><strong>Identificador:</strong> código único para localizar o defeito.</li>
+    <li><strong>Localização:</strong> requisito, seção, regra ou elemento do modelo afetado.</li>
+    <li><strong>Critério:</strong> qual característica de qualidade não foi atendida.</li>
+    <li><strong>Evidência:</strong> trecho, relação ou comportamento que demonstra o problema.</li>
+    <li><strong>Descrição e impacto:</strong> por que isso é um problema e que consequência pode causar.</li>
+    <li><strong>Ação proposta:</strong> correção sugerida ou informação que precisa ser obtida.</li>
+    <li><strong>Situação final:</strong> corrigido, pendente, aceito com justificativa ou não aplicável, com a respectiva explicação.</li>
+  </ol>
+  <div class="example">
+    <strong>Exemplo de registro de defeito</strong>
+    <p><strong>Código:</strong> DEF01</p>
+    <p><strong>Localização:</strong> RF07 — agendamento de consulta.</p>
+    <p><strong>Critério:</strong> verificabilidade.</p>
+    <p><strong>Evidência:</strong> o requisito utiliza a expressão “de forma rápida”, sem definir tempo ou condição de avaliação.</p>
+    <p><strong>Impacto:</strong> avaliadores diferentes podem chegar a conclusões distintas sobre o atendimento do requisito.</p>
+    <p><strong>Ação proposta:</strong> esclarecer a expectativa com base nas necessidades do contexto e estabelecer um critério de aceitação justificável.</p>
+    <p><strong>Situação:</strong> revisado após definição do critério e atualização do requisito.</p>
+  </div>
+  <p><strong>Regra de qualidade:</strong> não inventem defeitos apenas para preencher uma tabela. Se um artefato atender a determinado critério, registrem o resultado da revisão. O valor está na análise fundamentada, inclusive quando não for encontrado um problema.</p>
+</section>
+
+<section id="cronograma">
+  <p class="eyebrow">08 · Planejamento</p>
+  <h2>Cronograma sugerido</h2>
+  <p>O projeto está planejado para 6 a 8 encontros. A distribuição exata será ajustada ao calendário da disciplina. Algumas atividades podem ser realizadas em sala e outras concluídas pela equipe fora do horário de aula.</p>
+  <table>
+    <thead><tr><th>Encontro</th><th>Foco</th><th>Resultado ou marco</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>Apresentação do projeto e definição do tema</td><td>Proposta publicada no fórum do Moodle e submetida à aprovação</td></tr>
+      <tr><td>2</td><td>Escopo, envolvidos e planejamento da elicitação</td><td>Contexto, problema e plano de investigação</td></tr>
+      <tr><td>3</td><td>Análise e especificação dos requisitos</td><td>Primeira versão dos requisitos e regras de negócio</td></tr>
+      <tr><td>4</td><td>Modelagem UML e rastreabilidade</td><td>Diagramas, descrições textuais e matriz de relações</td></tr>
+      <tr><td>5</td><td>Auditoria e revisão por pares</td><td>Registro de defeitos, apontamentos e decisões</td></tr>
+      <tr><td>6</td><td>Correções e consolidação</td><td>Documento final revisado e apresentação preparada</td></tr>
+      <tr><td>7–8, se disponíveis</td><td>Apresentações e defesa técnica</td><td>Exposição dos resultados e avaliação individual</td></tr>
+    </tbody>
+  </table>
+  <div class="callout peach"><strong>Planejamento de equipe:</strong> estabeleçam prazos internos anteriores às datas de entrega. Não deixem a elaboração do documento, a revisão dos modelos e a preparação da apresentação para o último momento.</div>
+</section>
+
+<section id="apresentacao-final">
+  <p class="eyebrow">09 · Comunicação</p>
+  <h2>Apresentação e defesa técnica</h2>
+  <p>A apresentação deve demonstrar o processo realizado e as decisões tomadas. Não se trata de ler o relatório ou exibir todos os requisitos em sequência. A equipe deverá selecionar exemplos que evidenciem a compreensão do problema e a qualidade do trabalho.</p>
+  <h3>Roteiro sugerido</h3>
+  <ol>
+    <li><strong>Problema e contexto:</strong> qual situação motivou o projeto e quem é afetado?</li>
+    <li><strong>Elicitação e análise:</strong> como a equipe levantou informações e tratou dúvidas ou conflitos?</li>
+    <li><strong>Requisitos:</strong> quais são os requisitos mais representativos e como foram definidos?</li>
+    <li><strong>Modelagem:</strong> como os modelos representam o comportamento especificado?</li>
+    <li><strong>Auditoria:</strong> quais problemas foram encontrados? Apresentem pelo menos um exemplo concreto de análise e expliquem a decisão tomada. Se não houver defeitos em determinado artefato, expliquem os critérios utilizados para concluir que ele os atende.</li>
+    <li><strong>Revisões e limitações:</strong> o que mudou após a auditoria? O que ainda precisaria ser confirmado?</li>
+    <li><strong>Conclusão:</strong> quais aprendizados e dificuldades foram mais relevantes?</li>
+  </ol>
+  <h3>Participação individual</h3>
+  <p>Todos os integrantes devem participar da preparação e estar aptos a responder a perguntas sobre qualquer parte do trabalho. A professora poderá direcionar perguntas a integrantes específicos para verificar a compreensão individual, independentemente da responsabilidade assumida na organização da equipe.</p>
+  <p>O tempo de apresentação e a ordem dos grupos serão informados pela professora conforme o número de equipes e o tempo disponível em aula.</p>
+</section>
+
+<section id="avaliacao">
+  <p class="eyebrow">10 · Critérios de avaliação</p>
+  <h2>Como o projeto será avaliado?</h2>
+  <p>A avaliação considerará tanto o produto construído coletivamente quanto a capacidade individual de compreender, explicar e justificar as decisões tomadas. A tabela abaixo apresenta uma proposta inicial de distribuição dos pontos.</p>
+  <table>
+    <thead><tr><th>Critério</th><th>Peso</th><th>O que será observado</th></tr></thead>
+    <tbody>
+      <tr><td>Compreensão do problema e elicitação</td><td>15%</td><td>Clareza do problema, delimitação do escopo, identificação dos envolvidos e qualidade do registro das informações e hipóteses.</td></tr>
+      <tr><td>Especificação dos requisitos</td><td>25%</td><td>Clareza, consistência, classificação, identificadores, regras de negócio, critérios de aceitação e justificativa das decisões.</td></tr>
+      <tr><td>Modelagem e rastreabilidade</td><td>20%</td><td>Correção da notação, coerência com os requisitos, legibilidade dos modelos e qualidade das relações de rastreabilidade.</td></tr>
+      <tr><td>Verificação, validação e revisão</td><td>25%</td><td>Critérios explícitos, profundidade da análise, evidências, identificação de problemas, qualidade das correções e justificativa das decisões.</td></tr>
+      <tr><td>Apresentação e domínio individual</td><td>15%</td><td>Organização da exposição, clareza das justificativas, capacidade de responder às perguntas e demonstração individual de domínio do conteúdo.</td></tr>
+      <tr><td><strong>Total</strong></td><td><strong>100%</strong></td><td></td></tr>
+    </tbody>
+  </table>
+  <p>Os critérios serão aplicados com atenção à coerência entre o problema, os requisitos e os modelos, e não apenas à quantidade de artefatos entregues. A distribuição definitiva dos pontos e os critérios de desempenho poderão ser detalhados pela professora antes do início das entregas avaliativas.</p>
+</section>
+
+<section id="ia">
+  <p class="eyebrow">11 · Integridade acadêmica</p>
+  <h2>Uso responsável de ferramentas de inteligência artificial</h2>
+  <p>Ferramentas de inteligência artificial podem ser utilizadas como apoio quando isso for permitido pelas orientações da disciplina, por exemplo para levantar possibilidades de perguntas, revisar a clareza de uma frase ou discutir alternativas de organização. Seu uso não substitui a análise da equipe nem a responsabilidade pela qualidade dos artefatos entregues.</p>
+  <ul>
+    <li>Registrem quais ferramentas foram utilizadas e com qual finalidade.</li>
+    <li>Revisem criticamente sugestões, requisitos, regras, diagramas e referências gerados por ferramentas.</li>
+    <li>Não apresentem como real uma entrevista, observação, validação ou consulta que não aconteceu.</li>
+    <li>Não incluam dados pessoais ou informações confidenciais em ferramentas externas sem autorização adequada.</li>
+    <li>Confiram a correção técnica dos modelos e das afirmações produzidas.</li>
+    <li>Se utilizarem conteúdo gerado como ponto de partida, assumam a responsabilidade por verificá-lo, adaptá-lo e justificar sua inclusão.</li>
+  </ul>
+  <div class="callout pink"><strong>Princípio essencial:</strong> a equipe deve explicar e defender os artefatos entregues. A autoria do trabalho acadêmico implica responsabilidade pelas escolhas, pela correção das informações e pela integridade dos registros.</div>
+</section>
+
+<section id="checklist">
+  <p class="eyebrow">12 · Antes de entregar</p>
+  <h2>Checklist final da equipe</h2>
+  <p>Utilizem esta lista como uma revisão de qualidade. Marquem cada item somente após conferir o artefato correspondente.</p>
+  <ul class="checklist">
+    <li>O tema foi publicado no fórum de discussão do Moodle e aprovado pela professora.</li>
+    <li>O problema, o objetivo e o escopo estão descritos com clareza.</li>
+    <li>Os envolvidos foram identificados e o processo de elicitação foi registrado honestamente.</li>
+    <li>As hipóteses, dúvidas, restrições e limitações estão explícitas.</li>
+    <li>Os requisitos estão identificados, classificados e escritos de maneira clara.</li>
+    <li>Os requisitos não funcionais possuem critérios de verificação adequados sempre que possível.</li>
+    <li>As regras de negócio estão distinguidas dos requisitos funcionais quando pertinente.</li>
+    <li>As prioridades e os conflitos relevantes foram analisados e justificados.</li>
+    <li>Os diagramas estão legíveis e utilizam a notação UML corretamente.</li>
+    <li>As descrições textuais dos casos de uso correspondem aos modelos e requisitos.</li>
+    <li>A rastreabilidade foi verificada e as lacunas relevantes foram registradas.</li>
+    <li>A auditoria apresenta critérios, evidências, defeitos encontrados e decisões de revisão.</li>
+    <li>As alterações realizadas após a revisão estão refletidas na versão final.</li>
+    <li>O documento possui estrutura organizada, linguagem clara e referências quando aplicáveis.</li>
+    <li>Todos os integrantes revisaram o trabalho e conseguem explicar as decisões tomadas.</li>
+    <li>O uso de ferramentas de IA, quando houver, foi declarado de forma transparente.</li>
+    <li>O PDF abre corretamente e os diagramas podem ser lidos sem dificuldade.</li>
+  </ul>
+  <div class="callout mint"><strong>Vale destacar:</strong> uma boa especificação não é aquela que contém mais requisitos ou diagramas. É aquela em que as decisões são compreensíveis, justificadas, coerentes com as necessidades e passíveis de avaliação.</div>
+</section>
+</div>
+</div>
+</main>
+<footer>
+  <div class="wrap">
+    <div style="font-size:1.4rem;color:#9a82bc;margin-bottom:8px">✦ · 🎀 · ✦</div>
+    <strong>Do Requisito ao Modelo</strong><br>
+    Prof. Eduarda Maganha de Almeida
+  </div>
+</footer>
+
+
+</body></html>

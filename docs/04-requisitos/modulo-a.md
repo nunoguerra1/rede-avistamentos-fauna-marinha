@@ -1,6 +1,6 @@
 # Etapa 4 · Módulo A — Avistamentos
 
-> Autor: Nuno Guera · Revisor: parceiro (Módulo B) · Status: rascunho em revisão
+> Autor: Nuno Guerra · Auditoria: José Luiz (etapa 8) · Status: revisado após a auditoria (DEF-A01 a DEF-A15)
 
 ## 1. Decisões que fundamentam a especificação
 

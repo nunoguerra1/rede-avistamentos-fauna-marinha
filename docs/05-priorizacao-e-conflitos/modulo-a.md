@@ -1,6 +1,6 @@
 # Etapa 5 · Módulo A — Priorização e conflitos
 
-> Autor: Nuno Guera · Revisor: parceiro · A priorização conjunta dos dois módulos será consolidada depois.
+> Autor: Nuno Guerra · Auditoria: José Luiz (etapa 8) · Status: revisado após a auditoria. A leitura conjunta dos dois módulos está em [consolidado.md](consolidado.md).
 
 ## 1. Técnica e critérios
 
@@ -52,7 +52,7 @@ Prioridades refletem **decisões da equipe**, não necessidades confirmadas por 
 | RNF-A09 | Should | Proteção da base |
 | RN-A01 a RN-A03, RN-A05, RN-A07, RN-A08 | Must | Sustentam a confiabilidade do fluxo |
 | RN-A04, RN-A06, RN-A09, RN-A10 | Must | Qualidade mínima e proteção de dados e localização |
-| RN-A11 | Should | Apoio à eficiência da validação |
+| RN-A11 | Must | A ordenação por mídia faz parte do critério de aceitação de RF-A10 (Must). Antes estava como Should, o que deixava o critério de um requisito Must dependente de uma regra adiável (ponto levantado em `consolidado.md`, seção 4) |
 
 ## 4. Conflitos e decisões
 

@@ -1,6 +1,6 @@
 # Etapa 8 · Auditoria do Módulo B (Encalhes)
 
-> Auditor: Nuno Guera · Autor do módulo auditado: José Luiz · Status: rascunho, aguardando resposta do autor
+> Auditor: Nuno Guerra · Autor do módulo auditado: José Luiz · Status: rascunho, aguardando resposta do autor
 
 ## 1. Método
 
@@ -9,7 +9,8 @@ Foram lidos os arquivos do Módulo B das etapas 2 a 6, o glossário e o código-
 critério, evidência, consequência e ação proposta. A auditoria de apoio usou ferramenta de IA (ver `docs/09-uso-de-ia.md`);
 cada evidência foi conferida nos arquivos pelo auditor.
 
-Fora do escopo desta auditoria: a rastreabilidade do Módulo B (etapa 7), que ainda não foi criada.
+Fora do escopo desta auditoria: a rastreabilidade do Módulo B (etapa 7). Ela não existia quando a auditoria foi feita e foi
+criada depois (PR #19). Não houve prazo para auditá-la, o que fica registrado como limitação.
 
 ## 2. Resultado da revisão por artefato
 
@@ -21,7 +22,7 @@ Fora do escopo desta auditoria: a rastreabilidade do Módulo B (etapa 7), que ai
 | Etapa 5 (`docs/05-.../modulo-b.md`) | Atende: critérios explícitos; todos os RF, RNF e RN priorizados com justificativa | DEF-B15 |
 | Etapa 6 (`docs/06-.../modulo-b.md` e diagrama) | Atende em parte: o catálogo cobre RF-B01 a RF-B12; as associações do catálogo coincidem com o diagrama; há duas descrições completas (UC-B01 e UC-B05) | DEF-B06, DEF-B13 |
 | Glossário (compartilhado) | Não atende o critério de consistência | DEF-B04 |
-| Etapa 7 | Não auditada: documento ainda inexistente | — |
+| Etapa 7 (`docs/07-.../modulo-b.md`) | Não auditada: criada depois desta auditoria (PR #19); limitação por prazo | — |
 
 ## 3. Resumo dos defeitos
 

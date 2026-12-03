@@ -45,8 +45,8 @@ cidadão e a distinção entre avistamento e encalhe geram incerteza [R8]. Quem 
 Apoiar o registro padronizado e a validação de avistamentos, e o reporte e acompanhamento de encalhes de
 fauna marinha, conectando observadores, validadores e equipes de resposta.
 
-**DECISÃO D01 (confirmar em dupla):** o sistema é **complementar** ao SIMBA/PMP (porta de entrada e fluxo de
-validação), e não um substituto deles.
+**DECISÃO D01:** o sistema é **complementar** ao SIMBA/PMP (porta de entrada e fluxo de
+validação), e não um substituto deles. Adotada nos dois módulos (DEC-A04 e DEC-B04).
 
 ## 5. Justificativa
 
@@ -55,7 +55,7 @@ validação), e não um substituto deles.
 - Há risco de confusão entre avistamento e encalhe [R8] e de dados inconsistentes [R7].
 
 
-## 6. Escopo (proposta, a confirmar)
+## 6. Escopo
 
 ### Dentro do escopo
 - **Módulo A, Avistamentos:** registro de avistamento por observadores, consulta de registros e validação por especialista.
@@ -70,11 +70,16 @@ validação), e não um substituto deles.
 
 ## 7. Hipóteses iniciais
 
-Ver HIP01 a HIP04 na seção 2. Serão confirmadas, ajustadas ou descartadas na etapa 2 (elicitação).
+Ver HIP01 a HIP04 na seção 2. A situação de cada uma após a análise documental está na etapa 2 de cada módulo.
+Como questionário e entrevista não foram aplicados (D02), nenhuma hipótese foi confirmada por envolvido real.
 
 ## 8. Dúvidas em aberto
 
-- DUV01: quais grupos de fauna entram (cetáceos, tartarugas, aves, pinípedes)?
-- DUV02: qual região geográfica de cobertura?
-- DUV03: quem são os validadores e existe instituição parceira?
-- DUV04: como tratar dados pessoais do observador e a localização de animais sensíveis?
+| Dúvida | Situação |
+|---|---|
+| DUV01: quais grupos de fauna entram (cetáceos, tartarugas, aves, pinípedes)? | Resolvida provisoriamente por decisão da equipe: cetáceos e tartarugas marinhas (DEC-A01, DEC-B01). Encalhes admite grupo incerto no aviso |
+| DUV02: qual região geográfica de cobertura? | Resolvida provisoriamente: litoral brasileiro, sem restrição por estado (DEC-A02, DEC-B02). O atendimento de encalhes depende da cobertura de cada equipe |
+| DUV03: quem são os validadores e existe instituição parceira? | Resolvida provisoriamente: validadores cadastrados por instituições parceiras e aprovados por um administrador (DEC-A03); coordenação e equipe autorizada em Encalhes (DEC-B03). Nenhuma instituição real foi consultada |
+| DUV04: como tratar dados pessoais do observador e a localização de animais sensíveis? | Parcialmente tratada: RN-A09, RN-A10, RF-A19 e RNF-B01 a RNF-B04 (DEC-B10). Perfis de acesso e retenção de dados seguem em aberto |
+
+As resoluções são decisões da equipe, não confirmações de envolvidos reais (D02).

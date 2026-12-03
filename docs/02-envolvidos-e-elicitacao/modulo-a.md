@@ -1,6 +1,6 @@
 # Etapa 2 · Módulo A — Avistamentos
 
-> Autor: Nuno Guera · Revisor: parceiro (Módulo B) · Status: rascunho em revisão
+> Autor: Nuno Guerra · Auditoria: José Luiz (etapa 8) · Status: revisado após a auditoria (DEF-A01 a DEF-A15)
 
 ## 1. Envolvidos do Módulo A
 
@@ -79,10 +79,12 @@ a usuários reais. Os modelos de convite e roteiros ficam como apêndice.
 
 | Hipótese | Situação | Justificativa |
 |---|---|---|
-| HIP01 (sem canal único para o cidadão) | Não confirmada | Nenhum achado trata disso diretamente; entra em T2 (perguntas 2 e 3) |
+| HIP01 (sem canal único para o cidadão) | Não confirmada | Nenhum achado trata disso diretamente. Seria investigada por T2 (perguntas 2 e 3), que não foi aplicada (D02); segue como hipótese a confirmar em situação real |
 | HIP02 (avistamentos dispersos e sem padronização) | **Parcialmente sustentada** | ACH05 mostra circulação em mensageiros; falta evidência de falta de padronização |
-| HIP03 (informação incompleta atrasa atendimento) | Não confirmada | Mais ligada ao Módulo B; vai para T3 |
-| HIP04 (registros de cidadãos têm qualidade variável) | Não confirmada | R7 mostra filtragem de inconsistências no SIMBA, mas não é específico de cidadãos; entra em T3 (pergunta 3) |
+| HIP03 (informação incompleta atrasa atendimento) | Não confirmada | Mais ligada ao Módulo B. Seria investigada por T3, que não foi aplicada (D02) |
+| HIP04 (registros de cidadãos têm qualidade variável) | Não confirmada | R7 mostra filtragem de inconsistências no SIMBA, mas não é específico de cidadãos. Seria investigada por T3 (pergunta 3), que não foi aplicada (D02) |
+
+As colunas "Como confirmar" e "Como resolver" das etapas seguintes citam T2 e T3 como o instrumento que **seria** usado em situação real. Nenhuma resposta desses instrumentos foi coletada.
 
 ## 7. Limitações e o que precisaria ser confirmado em situação real
 

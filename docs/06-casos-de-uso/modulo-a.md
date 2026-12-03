@@ -1,6 +1,6 @@
 # Etapa 6 · Módulo A — Casos de uso
 
-> Autor: Nuno Guera · Revisor: parceiro (Módulo B) · Status: rascunho em revisão
+> Autor: Nuno Guerra · Auditoria: José Luiz (etapa 8) · Status: revisado após a auditoria (DEF-A01 a DEF-A15)
 
 ## 1. Diagrama
 
@@ -35,6 +35,10 @@ Decisões de modelagem:
 | UC-A13 | Marcar registro como sensível | Validador, Administrador | RF-A19 | RN-A10 |
 
 Os requisitos não funcionais (RNF-A01 a A09) são transversais e não pertencem a um caso de uso específico.
+
+Passos que dependem de requisitos Should ou Could só ocorrem quando o requisito estiver na versão: em UC-A01, o passo 9
+(confirmação, RF-A08, Should) e o fluxo 9a (RF-A05, Could); em UC-A07, o aviso ao observador no passo 7 (RF-A09, Should).
+A criação do registro e a decisão de validação, que são Must, são verificadas sem depender desses passos.
 
 
 ## 3. Descrição textual: UC-A01 Registrar avistamento
@@ -96,7 +100,7 @@ Avistamento armazenado, identificável e disponível na fila do validador.
 ### Fluxos alternativos
 - **6a.** O validador rejeita o registro, informando o motivo (RN-A08).
 - **6b.** O validador considera o registro insuficiente: executa UC-A08 (extensão) e o registro fica "necessita mais informação".
-- **6d.** O registro é sensível: executa UC-A13.
+- **6c.** O registro é sensível: executa UC-A13 (extensão).
 
 ### Fluxos de exceção
 - **3e.** O registro é de autoria do próprio validador: o sistema impede a validação (RN-A03).

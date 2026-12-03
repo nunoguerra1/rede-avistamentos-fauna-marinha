@@ -5,8 +5,8 @@ Um arquivo por módulo:
 - [Módulo A — Avistamentos](modulo-a.md)
 - [Módulo B — Encalhes](modulo-b.md)
 
-O diagrama geral é único e fica em `diagramas/`. O código-fonte está em `diagramas/src/casos-de-uso.puml`
-e a imagem em `diagramas/export/casos-de-uso.png`.
+Os diagramas ficam em `diagramas/`, um por módulo, por legibilidade. Os códigos-fonte estão em. O código-fonte está em `diagramas/src/casos-de-uso-modulo-a.puml`e`casos-de-uso-modulo-b.puml`
+e as imagens em `diagramas/export/casos-de-uso.png`.
 O PlantUML e o PNG apresentam a proposta integrada do item 9. O vínculo entre UC-A04 e UC-B04 depende do alinhamento conjunto de INT-01.
 
 ## Conferências da professora (aplicadas ao diagrama)

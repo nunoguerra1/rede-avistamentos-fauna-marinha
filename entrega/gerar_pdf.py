@@ -28,7 +28,8 @@ IDENTIFICACAO = {
     "instituicao": "Universidade Tecnológica Federal do Paraná",
     "campus": "Campus Cornélio Procópio",
     "curso": "Análise e Desenvolvimento de Sistemas",
-    "integrantes": ["Nuno Guerra", "José Luiz"],
+    "integrantes": [("Nuno Guerra", "2706504"), ("José Luiz", "2564432")],
+    "repositorio": "https://github.com/nunoguerra1/rede-avistamentos-fauna-marinha",
     "titulo": "Rede de Registro de Avistamentos e Encalhes de Fauna Marinha",
     "subtitulo": "Especificação, modelagem e validação de requisitos de software",
     "disciplina": "Requisitos de Software",
@@ -449,9 +450,13 @@ da elicitação, os requisitos, os modelos de casos de uso e a verificação e v
 
 Esta é a versão consolidada para entrega. Para caber em um documento de leitura, as tabelas trazem as colunas
 essenciais de cada artefato. As versões completas de cada etapa (justificativas de prioridade, descrições adicionais de
-casos de uso, a ficha detalhada de cada defeito) estão no repositório do projeto: <https://github.com/nunoguerra1/rede-avistamentos-fauna-marinha>.
+casos de uso, a ficha detalhada de cada defeito) estão no repositório do projeto: <{i['repositorio']}>.
 
-{secao("Equipe e organização", '''A equipe tem dois integrantes. O sistema foi dividido em dois módulos que se tocam em um único ponto, a
+{secao("Equipe e organização", md_tabela(["Integrante", "RA", "Módulo", "Responsabilidade"], [
+        [i["integrantes"][0][0], i["integrantes"][0][1], "A — Avistamentos", "Registro, validação e consulta de avistamentos; auditoria do Módulo B"],
+        [i["integrantes"][1][0], i["integrantes"][1][1], "B — Encalhes", "Reporte, encaminhamento e acompanhamento de encalhes; auditoria do Módulo A"],
+    ]) + '''
+A equipe tem dois integrantes. O sistema foi dividido em dois módulos que se tocam em um único ponto, a
 passagem de um animal avistado em terra para o fluxo de encalhes (interface INT-01). Nuno Guerra respondeu pelo Módulo A
 (Avistamentos) e auditou o Módulo B; José Luiz respondeu pelo Módulo B (Encalhes) e auditou o Módulo A. Com só duas
 pessoas, cada integrante acumulou no próprio módulo os papéis sugeridos no enunciado (elicitação, especificação,
@@ -737,7 +742,7 @@ strong { font-weight: bold; }
 
 def capa_html():
     i = IDENTIFICACAO
-    nomes = "<br>".join(html.escape(n) for n in i["integrantes"])
+    nomes = "<br>".join(f"{html.escape(n)} — RA {ra}" for n, ra in i["integrantes"])
     return f"""
 <section class="capa">
   <div>{html.escape(i['instituicao'])}<br>{html.escape(i['campus'])}<br>{html.escape(i['curso'])}</div>
@@ -747,7 +752,8 @@ def capa_html():
     <p class="sub">{html.escape(i['subtitulo'])}</p>
     <p class="natureza">Documento de especificação de requisitos apresentado ao {html.escape(i['projeto'])},
     da disciplina de {html.escape(i['disciplina'])}, como entrega final do projeto.<br><br>
-    Professora: {html.escape(i['professora'])}</p>
+    Professora: {html.escape(i['professora'])}<br><br>
+    Repositório do projeto: <a href="{i['repositorio']}">{html.escape(i['repositorio'])}</a></p>
   </div>
   <div>{html.escape(i['cidade'])}<br><span style="font-weight:normal;text-transform:none">{html.escape(i['data'])}</span></div>
 </section>"""

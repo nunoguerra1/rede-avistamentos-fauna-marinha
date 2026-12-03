@@ -1,0 +1,57 @@
+@startuml
+title Casos de uso - Módulo B: Encalhes
+left to right direction
+skinparam shadowing false
+skinparam dpi 150
+skinparam defaultFontSize 15
+skinparam packageStyle rectangle
+skinparam nodesep 16
+skinparam ranksep 70
+skinparam usecase {
+  BackgroundColor #FFFFFF
+  BorderColor #1F4E79
+}
+skinparam actorBorderColor #1F4E79
+
+actor "Observador" as OBS
+actor "Instituição de\nmonitoramento" as INS
+actor "Equipe de resposta" as EQP
+actor "Coordenação" as COO
+
+rectangle "Rede de Registro de Avistamentos e Encalhes" {
+
+  package "Módulo A - Avistamentos (referência)" {
+    usecase "UC-A04\nEncaminhar animal em terra\nao fluxo de encalhes" as UCA04
+  }
+
+  package "Módulo B - Encalhes" {
+    usecase "UC-B01\nReportar encalhe" as UCB01
+    usecase "UC-B04\nReceber encaminhamento\nde Avistamentos" as UCB04
+    usecase "UC-B06\nLiberar e consultar\nretorno do aviso" as UCB06
+    usecase "UC-B03\nEncaminhar e assumir aviso" as UCB03
+    usecase "UC-B05\nRealizar triagem\nde ocorrência" as UCB05
+    usecase "UC-B02\nAcompanhar caso" as UCB02
+    usecase "UC-B07\nEncerrar caso" as UCB07
+    usecase "UC-B08\nVincular avisos\nduplicados" as UCB08
+    usecase "UC-B10\nPropor retorno\na Avistamentos" as UCB10
+    usecase "UC-B09\nConsultar resumo\noperacional" as UCB09
+  }
+}
+
+OBS --> UCB01
+OBS --> UCB06
+OBS --> UCA04
+
+UCB03 <-- EQP
+UCB05 <-- EQP
+UCB02 <-- EQP
+UCB06 <-- EQP
+UCB07 <-- EQP
+UCB08 <-- EQP
+UCB10 <-- EQP
+UCB03 <-- COO
+UCB09 <-- COO
+UCB09 <-- INS
+
+UCA04 .> UCB04 : <<include>>
+@enduml

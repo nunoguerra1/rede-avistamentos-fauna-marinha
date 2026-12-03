@@ -17,7 +17,7 @@ situação final (corrigido, pendente, aceito com justificativa ou não aplicáv
 | DEF-A08 | Aceita | Conta incorreta: 120 Mbit a 1 Mbps levam 120 s | RNF-A06 (PR 13) | Corrigido |
 | DEF-A09 | Aceita | O resultado passa a ser exibido na lista do observador, alinhado a UC-A09, sem prazo sem justificativa | RF-A09 (etapa 4) | Corrigido |
 | DEF-A10 | Aceita | O campo "local de partida" não existia | RF-A05 (etapa 4) e UC-A01 (etapa 6) | Corrigido |
-| DEF-A11 | Aceita | Fluxos citavam casos de uso sem relação no diagrama | UC-A01 (fluxo 1e), diagrama (extend UC-A13 e UC-A07) | Corrigido |
+| DEF-A11 | Aceita | Fluxos citavam casos de uso sem relação no diagrama | UC-A01 (fluxo 1e), diagrama (extend UC-A13 e UC-A07) | Corrigido; Diagrama dividido por módulo (PR 17). |
 | DEF-A12 | Aceita | T2 não foi aplicada; ACH03 só recomenda indicadores | NEC-A05 (PR 13) e NEC-A11 (etapa 3) | Corrigido |
 | DEF-A13 | Aceita | Faltavam a referência do WCAG e uma justificativa honesta do volume | RNF-A04, RNF-A05 e RA5 | Corrigido |
 | DEF-A14 | Aceita | A coluna "Decisão" não indicava que dependia do parceiro; método de MoSCoW diferente do B | Etapa 5 do A | Corrigido no Módulo A; padronização com o B no `consolidado.md` |

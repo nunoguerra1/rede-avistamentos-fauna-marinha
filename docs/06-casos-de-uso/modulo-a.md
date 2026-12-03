@@ -4,13 +4,13 @@
 
 ## 1. Diagrama
 
-![Diagrama de casos de uso](../../diagramas/export/casos-de-uso.png)
+![Diagrama de casos de uso do Módulo A](../../diagramas/export/casos-de-uso-modulo-a.png)
 
-Fonte editável: `diagramas/src/casos-de-uso.puml`.
+Fonte editável: diagramas/src/casos-de-uso-modulo-a.puml. O diagrama é apresentado em duas partes, uma por módulo, para manter a legibilidade; o ponto de contato é UC-A04 incluindo UC-B04, presente nas duas.
 
 Decisões de modelagem:
 
-- Os casos de uso e atores do Módulo B (UC-B01 a UC-B10) foram definidos pelo parceiro; o diagrama integrado em `diagramas/` é o vigente.
+- Os casos de uso e atores do Módulo B (UC-B01 a UC-B10) foram definidos pelo parceiro e aparecem no diagrama do Módulo B (diagramas/export/casos-de-uso-modulo-b.png); aqui só o UC-B04 é mostrado como referência.
 - Operador de turismo e voluntário são **tipos** de observador (RF-A07), não atores separados.
 - O SIMBA não aparece como ator porque não há integração técnica nesta versão (RES-A02).
 - `UC-A04` inclui `UC-B04` (INT-01): encaminhar um animal em terra executa o recebimento do encaminhamento no Módulo B.

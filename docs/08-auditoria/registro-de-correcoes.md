@@ -27,4 +27,4 @@ situação final (corrigido, pendente, aceito com justificativa ou não aplicáv
 
 | DEF | Decisão | Justificativa | Correção | Situação final |
 |---|---|---|---|---|
-| DEF-B01 a DEF-B15 | _a preencher pelo José_ | | | |
+| DEF-B01 a DEF-B15 | Sem resposta | O autor do Módulo B não respondeu à auditoria dentro do prazo da entrega | Nenhuma | Pendente. Os defeitos seguem abertos como registrados na auditoria do Módulo B e estão declarados como limitação |

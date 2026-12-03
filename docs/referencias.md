@@ -4,8 +4,8 @@ R1 a R9 foram consultadas originalmente em 26/11/2026.
 
 - R1: artigo na Ocean and Coastal Research (SciELO), sobre registros dos PMPs no SIMBA. https://scielo.br/j/ocr/a/LFQqDZ3dHdKmkhgrFPNY7rG/?lang=en
 - R2: DIAS, L. V. Relação entre dados de monitoramento de encalhes de boto-cinza e a pesca. TCC, UNESP, 2024. https://repositorio.unesp.br/bitstreams/fe2143c2-853e-4563-82a7-78af45f54da8/download
-- R3: artigo sobre o PMP-BS, Univali. https://periodicos.univali.br/index.php/bjast/article/view/19193/11443
-- R4: Bem Paraná. Frentes frias trazem novos inquilinos ao litoral do Paraná (PMP-BS/LEC-UFPR). https://www.bemparana.com.br/noticias/parana/frentes-frias-trazem-novos-inquilinos-ao-litoral-do-parana
+- R3: PONTALTI, M. et al. Causas de morte e reabilitação de cetáceos no Sudeste-Sul do Brasil registrados pelo monitoramento sistemático de praias. Brazilian Journal of Aquatic Science and Technology, v. 27, n. 1, p. 34–46, 2023. DOI 10.14210/bjast.v27n1.19193. https://periodicos.univali.br/index.php/bjast/article/view/19193/11443
+- R4: HEIM, João (Assessoria UFPR). Frentes frias trazem novos ‘inquilinos’ ao Litoral do Paraná. Bem Paraná, 17 jun. 2026. https://www.bemparana.com.br/noticias/parana/frentes-frias-trazem-novos-inquilinos-ao-litoral-do-parana/
 - R5: ICMBio/CMA. Guia de fotografias científicas de mamíferos aquáticos. https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/fauna-e-flora/GuiadeFotografiasCientficasdeMamferosAquticosDuranteAtendimentodeEncalhesManejoseNecrpsias1.pdf
 - R6: Mackenzie. Encalhe de cetáceos no litoral paulista. https://dspace.mackenzie.br/handle/10899/38845
 - R7: anais Even3, estudo de encalhes com dados do SIMBA. https://static.even3.com/anais/1341678.pdf

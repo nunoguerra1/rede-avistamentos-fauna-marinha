@@ -19,3 +19,8 @@ NEC = necessidade · ENV = envolvido · UC = caso de uso · DEF = defeito da aud
 ## Como trabalhamos
 
 Ver [CONTRIBUTING.md](CONTRIBUTING.md) e [PLANO-DE-PRS.md](PLANO-DE-PRS.md).
+
+## Documento final
+
+O PDF de entrega está em `entrega/Rede-Fauna-Marinha-Documento-Final.pdf`. Para gerar de novo a partir dos `.md`:
+`pip install markdown pypdf` e `python entrega/gerar_pdf.py` (usa o Microsoft Edge ou o Chrome instalado).

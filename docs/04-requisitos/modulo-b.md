@@ -60,8 +60,8 @@ Os controles se apoiam em R10 e nos achados da Etapa 2. As verificações propos
 RNF-A02, RNF-A04 e RNF-A08 são referências para o reporte em campo. O português do Brasil de
 RNF-A03 também se aplica como referência. RNF-A07 e RNF-A09 orientam disponibilidade e cópias de
 segurança. Os valores de tempo, carga e volume de Avistamentos requerem avaliação antes da adoção em
-Encalhes. Em RNF-A06, o envio de três arquivos de 5 MB a 1 Mbps levaria ao menos 120 segundos, além
-da sobrecarga de transmissão, quando a confirmação depende do envio completo. Ponto para a auditoria cruzada.
+Encalhes. A meta de RNF-A06 foi revista após a auditoria (DEF-A08): até 10 segundos sem mídia e até 60 segundos
+com três fotos de 2 MB a 1 Mbps.
 
 ## 4. Regras de negócio (RN)
 
@@ -97,7 +97,7 @@ condicionadas ao alinhamento indicado na seção 6.
 
 ## 6. Pendências e dependências
 
-- **INT-01.** DEC-A08, RF-A06 e RN-A07 encaminham animal em terra e o retiram da fila de validação de Avistamentos. O [catálogo](../06-casos-de-uso/modulo-a.md) e o [diagrama provisório](../../diagramas/src/casos-de-uso.puml) relacionam UC-A04 a UC-B01 por inclusão e associam a equipe a UC-B01 e UC-B02. Em Encalhes, RF-B05 e RF-B06 propõem receber a suspeita e levar a avaliação à equipe, conforme o cenário T4. Alinhar a distinção entre quem origina o aviso e quem o assume, quais dados acompanham o envio, quem revisa a classificação e como o destino devolve o aceite. O retorno em RF-B07 é uma proposta complementar. Se o retorno for aceito, alinhar como Avistamentos reaproveita o registro de origem ou recebe um registro vinculado, conforme suas condições de entrada e validação. O retorno exige conferir RN-A04, pois Encalhes admite grupo e horário de observação desconhecidos. Se for recusado, o caso permanece com Encalhes e o motivo fica registrado. Alinhar como concluir uma solicitação sem resposta.
+- **INT-01.** DEC-A08, RF-A06 e RN-A07 encaminham animal em terra e o retiram da fila de validação de Avistamentos. No modelo de casos de uso, UC-A04 inclui UC-B04. Em Encalhes, RF-B05 e RF-B06 propõem receber a suspeita e levar a avaliação à equipe, conforme o cenário T4. Alinhar a distinção entre quem origina o aviso e quem o assume, quais dados acompanham o envio, quem revisa a classificação e como o destino devolve o aceite. O retorno em RF-B07 é uma proposta complementar. Se o retorno for aceito, alinhar como Avistamentos reaproveita o registro de origem ou recebe um registro vinculado, conforme suas condições de entrada e validação. O retorno exige conferir RN-A04, pois Encalhes admite grupo e horário de observação desconhecidos. Se for recusado, o caso permanece com Encalhes e o motivo fica registrado. Alinhar como concluir uma solicitação sem resposta.
 - **DUV01 a DUV04 e DUV09.** Confirmar fauna e área, quais equipes assumem cada trecho e o destino alternativo. Sem equipe que aceite, o caso continua sob responsabilidade da coordenação, e eventual encerramento por ela depende de DUV09. Alinhar permissões, critérios de sensibilidade e a proteção enquanto a avaliação estiver pendente, perfis de auditoria e prazo de retenção. A participação de ENV-B03, ENV04 e ENV06 na resposta ainda precisa ser definida.
 - **DUV05 a DUV08 e DUV10.** Confirmar as condições do aviso direto, o mínimo útil em campo, quando solicitar complemento, os critérios de comparação de duplicatas e o prazo e conteúdo do retorno. Definir o limite de tentativas inválidas do comprovante. A opção sem cadastro é proposta para Encalhes e não se estende às entradas de Avistamentos.
 - **D01 e D03.** Confirmar em dupla o caráter complementar ao SIMBA/PMP e a convenção de identificadores. O reporte não garante atendimento em todos os trechos.

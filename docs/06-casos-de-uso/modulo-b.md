@@ -4,16 +4,16 @@
 
 ## 1. Diagrama
 
-[Diagrama compartilhado atual](../../diagramas/export/casos-de-uso.png), com os casos provisórios de Encalhes.
-A fonte editável é `diagramas/src/casos-de-uso.puml`. O catálogo e as descrições são a entrega do item 11.
-A proposta para o PlantUML e o PNG fica para a consolidação em dupla (item 9 do [plano](../../PLANO-DE-PRS.md)).
+![Diagrama de casos de uso do Módulo B](../../diagramas/export/casos-de-uso-modulo-b.png)
+
+Fonte editável: diagramas/src/casos-de-uso-modulo-b.puml. O ponto de contato com Avistamentos é UC-A04 incluindo UC-B04, presente nos dois diagramas.
 
 Decisões de modelagem
 
 - O **Observador** (ENV01) é o papel compartilhado que reporta diretamente e consulta o retorno. A **Coordenação** (ENV-B02) encaminha e trata avisos sem destino. A **Equipe de resposta** (ENV-B01) aceita, avalia e acompanha os casos. A **Instituição de monitoramento** (ENV05) é compartilhada e consulta o resumo quando autorizada (RF-B12). A composição da rede e as permissões seguem em revisão (DUV03, DUV04).
 - RNF-B06 restringe a trilha ao perfil autorizado para auditoria. A atribuição desse perfil segue pendente. ENV-B03, ENV04 e ENV06 têm participação em aberto em Encalhes. SIMBA e PMP ficam fora das associações de integração técnica (DEC-B04, RES-B02).
 - **UC-B01** conserva o reporte de encalhe, entendido como aviso direto de suspeita. O Observador é seu ator no catálogo. **UC-B02** conserva o acompanhamento pela equipe responsável. Em **UC-B06**, a equipe libera o retorno, e o notificante usa o comprovante para consultar apenas o próprio aviso (RN-B07).
-- **INT-01.** UC-A04 estende UC-A01 quando o Observador informa animal em terra (DEC-A08, RF-A06, RN-A07). RF-A06 e RF-B05 são Must. No fluxo de sucesso de UC-A04, o recebimento é obrigatório. A direção atual do `«include»` parte de UC-A04 para o comportamento incluído. O alvo UC-B01, porém, representa um aviso direto com dados mínimos e comprovante próprios. A proposta é incluir **UC-B04**, que recebe a suspeita com ID de origem e dados autorizados e evita duplicar o caso ao reenviar o mesmo ID (DEC-B07, RF-B05, RN-B02, CON-B02). O Observador participa via UC-A04. O repasse segue pendente de alinhamento.
+- **INT-01.** UC-A04 estende UC-A01 quando o Observador informa animal em terra (DEC-A08, RF-A06, RN-A07). RF-A06 e RF-B05 são Must. No fluxo de sucesso de UC-A04, o recebimento é obrigatório. O `«include»` parte de UC-A04 para o comportamento incluído. UC-B01 não serve como alvo, porque representa um aviso direto com dados mínimos e comprovante próprios. Por isso, UC-A04 inclui **UC-B04**, que recebe a suspeita com ID de origem e dados autorizados e evita duplicar o caso ao reenviar o mesmo ID (DEC-B07, RF-B05, RN-B02, CON-B02). O Observador participa via UC-A04. O repasse segue pendente de alinhamento.
 - **UC-B08** e **UC-B09** representam RF-B08 e RF-B12 (Should). **UC-B10** representa RF-B07 (Could), condicionado a avaliação como avistamento, acordo de INT-01 e aceite do destino para registrar o encaminhamento (RN-B06, RN-B08). A triagem e o encerramento regular são completos sem essas opções. A proposta usa associações com os atores e o `«include»` da entrega, mantendo o `«extend»` de Avistamentos. A ordem das atividades fica nos fluxos textuais.
 
 ## 2. Catálogo de casos de uso

@@ -1,6 +1,6 @@
 # Etapa 8 · Auditoria do Módulo B (Encalhes)
 
-> Auditor: Nuno Guerra · Autor do módulo auditado: José Luiz · Status: rascunho, aguardando resposta do autor
+> Auditor: Nuno Guerra · Autor do módulo auditado: José Luiz · Status: concluída; sem resposta do autor no prazo
 
 ## 1. Método
 
@@ -131,5 +131,8 @@ criada depois (PR #19). Não houve prazo para auditá-la, o que fica registrado 
 
 ## 6. Situação final
 
-Todos os defeitos estão **abertos**, aguardando resposta do autor do Módulo B (José Luiz). A situação final de cada um
-(corrigido, pendente, aceito com justificativa ou não aplicável) será registrada após a discussão em dupla.
+Todos os defeitos continuam **abertos**. O autor do Módulo B (José Luiz) não respondeu à auditoria dentro do prazo da
+entrega, e por isso nenhum defeito tem decisão ou correção registrada. Exceção parcial: o DEF-B04 foi resolvido na
+correção conjunta do glossário, que passou a ter uma única definição de "Avistamento" e de "Encalhe"; falta apenas o
+registro da decisão pelo autor. Os defeitos de consequência alta (DEF-B01 e DEF-B02) estão declarados como limitação
+na validação e nas considerações finais.

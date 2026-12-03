@@ -70,8 +70,7 @@ encaminhamento quando o observador indica um animal em terra. O registro segue p
 informados e fica fora da fila de validação de Avistamentos. RF-A06 foi classificado como Must na
 [priorização de Avistamentos](../05-priorizacao-e-conflitos/modulo-a.md).
 
-O [catálogo de casos de uso](../06-casos-de-uso/modulo-a.md) indica que UC-A04 inclui UC-B01. O
-[diagrama provisório](../../diagramas/src/casos-de-uso.puml) associa a equipe de resposta a UC-B01 e UC-B02.
+No modelo de casos de uso, UC-A04 inclui UC-B04, que recebe o encaminhamento em Encalhes.
 No cenário da etapa 2 de Encalhes, o observador (ENV01) dá o aviso inicial.
 
 | ID | Ponto de contato | Descrição | Ação |

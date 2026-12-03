@@ -17,7 +17,7 @@
 | NEC-A08 | Ter proteção dos dados pessoais de quem registra e da localização de animais ou áreas sensíveis, para evitar riscos às pessoas e aos animais | ENV01 a ENV05 | DUV04; legislação de proteção de dados | INF |
 | NEC-A09 | Moderar registros inadequados e gerenciar quem pode validar, para manter a qualidade e a segurança da base | ENV06 | HIP | HIP |
 | NEC-A10 | Consultar os registros por espécie, local e período, para estudar a ocorrência dos animais | ENV04, ENV05 | [R6]; ACH02 | INF |
-| NEC-A11 | Conhecer o perfil de quem contribui, para avaliar engajamento e a base de voluntários | ENV05 | ACH03 | DOC |
+| NEC-A11 | Conhecer o perfil de quem contribui, para avaliar engajamento e a base de voluntários | ENV05 | ACH03 | INF |
 
 ## 2. Restrições
 

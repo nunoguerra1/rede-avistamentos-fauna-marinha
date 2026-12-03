@@ -23,6 +23,7 @@ O ENV05 é compartilhado entre os módulos.
 - RA2: LODI, L. et al. Cidadãos, mídia social e ciência: a Ciência Cidadã como ferramenta de engajamento público na pesquisa com cetáceos. Desenvolvimento e Meio Ambiente, v. 61, 2023. https://revistas.ufpr.br/made/article/download/80466/49161/365641
 - RA3: Revista Pesquisa FAPESP. Presença de baleias-jubarte no litoral brasileiro incentiva a prática de avistamento. https://revistapesquisa.fapesp.br/presenca-de-baleias-jubarte-no-litoral-brasileiro-incentiva-a-pratica-de-avistamento/
 - RA4: MIRANDA, G. M. N. Levantamento de cetáceos observados no Rio de Janeiro após o período da pandemia do COVID-19 e a importância da ciência cidadã. TCC. https://saojose.br/wp-content/uploads/2025/05/Geovana-Maria-do-Nascimento-Miranda-1.pdf
+- RA5: W3C. Web Content Accessibility Guidelines (WCAG) 2.1, critério de sucesso 1.4.3, Contraste (mínimo). https://www.w3.org/TR/WCAG21/
 
 Acesso em 26/11/2026.
 
